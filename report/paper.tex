@@ -1,0 +1,201 @@
+% DECODE - demo paper, ECAI 2025 demonstration-track format
+% (<= 3 pages + 1 page of references, English, single-blind => author names visible).
+% Build:  latexmk -pdf paper.tex      (or: pdflatex paper && bibtex paper && pdflatex paper && pdflatex paper)
+% Uses the official ECAI class (ecai.cls + ecai.bst, from the ECAI LaTeX kit) when present;
+% otherwise a look-alike layout (ecai-fallback.sty) is used so that the paper still compiles.
+\IfFileExists{ecai.cls}{\documentclass{ecai}}%
+  {\documentclass[10pt,twocolumn]{article}\usepackage{ecai-fallback}}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit}
+
+% ---------------------------------------------------------------- fill in before submitting
+\newcommand{\TODO}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\videourl}{\url{https://www.youtube.com/watch?v=4lcykMRsmvI}}
+\newcommand{\codeurl}{\url{https://github.com/cyjere/CC3-LLM}}
+% numbers produced by the code (scripts/build_graph.py, eval/run_eval.py)
+% results/ next to this file (Overleaf) or ../results/ (local build from report/)
+\IfFileExists{results/n_questions.tex}{\def\resdir{results/}}{\def\resdir{../results/}}
+\IfFileExists{\resdir graph_stats.tex}{\input{\resdir graph_stats.tex}}%
+  {\def\nEntities{\TODO{N}}\def\nRelations{\TODO{N}}\def\nCommunities{\TODO{N}}\def\nChunks{20}}
+\IfFileExists{\resdir n_questions.tex}{\input{\resdir n_questions.tex}}{\def\nQuestions{24}}
+
+\begin{document}
+\raggedbottom
+% \paperid{} only for double-blind submissions (demo track is single-blind)
+\begin{frontmatter}
+\title{DECODE: A Knowledge-Graph and Tool-Grounded Agent that Explains Economics to Non-Specialists}
+
+\author[A]{\fnms{Yennipena Jérémie}~\snm{Coulibaly}}
+\author[A]{\fnms{Antoine}~\snm{Salazar}}
+\address[A]{Université Claude Bernard Lyon~1, France --- course \emph{Theory and Practical Applications of Large Language Models}}
+
+\begin{abstract}
+Budget debates and central-bank decisions affect everyone, yet the economic reasoning behind them
+is hard to follow. Large language models (LLMs) can explain it, but they hallucinate facts and are
+unreliable at arithmetic. We demonstrate \textbf{DECODE}, a conversational agent that popularises
+economics while keeping every claim traceable. DECODE (i)~builds a knowledge graph from raw course
+texts with an LLM, in the spirit of GraphRAG; (ii)~answers statistical questions with deterministic
+tools over an independent database of official INSEE figures; (iii)~writes under explicit
+popularisation constraints; and (iv)~checks, before display, that every figure in its answer comes
+from a source, triggering one self-correction otherwise. The demo shows the agent's reasoning
+live (graph neighbourhood, tool calls, figure check) and compares it side by side with LLM-only,
+chunk-RAG and GraphRAG baselines on \nQuestions{} questions.
+Video: \videourl. Code: \codeurl.
+\end{abstract}
+\end{frontmatter}
+
+\section{Introduction}
+LLMs are increasingly used as tutors, mostly in mathematics, much less in economics, although public
+decisions rely on economic theories that citizens rarely master. Two weaknesses limit their use
+as economics tutors. First, their knowledge is opaque and fine-tuning them on new facts encourages
+hallucinations~\cite{gekhman2024finetuning}; their explanations may also not reflect how they actually
+reached an answer~\cite{turpin2023unfaithful}. Second, they are probabilistic text predictors and
+often get exact arithmetic and aggregation wrong~\cite{dziri2023faith}, which is critical when an
+answer quotes an inflation rate or a growth figure.
+
+Knowledge graphs (KGs) constrain and expose LLM reasoning~\cite{luo2024rog,sun2024tog}, and GraphRAG
+shows that an LLM can build such a graph itself from raw text and then reason over its
+communities~\cite{edge2024graphrag}. DECODE combines these ideas with tool use and a deterministic
+verification step. \textbf{Target audience:} high-school students, citizens and teachers who need
+short, correct and sourced explanations. \textbf{Contributions:} (1)~an end-to-end open-source pipeline,
+from raw texts to an LLM-built economics KG; (2)~a tool-using agent that separates \emph{conceptual}
+knowledge (graph) from \emph{numerical} knowledge (statistics database and calculator); (3)~a
+judge-free numerical-faithfulness check with self-correction; (4)~an interactive interface that makes
+every reasoning step visible and compares four grounding strategies under the same prompt.
+
+\section{System}
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\scriptsize,
+  b/.style={draw, rounded corners=2pt, align=center, inner sep=2.5pt, minimum height=7mm, text width=15mm},
+  a/.style={-{Stealth[length=1.6mm]}, semithick}]
+\node[b, fill=gray!10] (txt) at (0,1.5) {Raw course texts};
+\node[b, fill=green!10] (kg) at (2.75,1.5) {Knowledge graph\\+ communities};
+\node[b, fill=blue!8] (db) at (5.5,1.5) {INSEE statistics database};
+\node[b] (q) at (0,0) {User question};
+\node[b, fill=orange!15] (ag) at (2.75,0) {DECODE agent (tool use)};
+\node[b, fill=red!8] (chk) at (5.5,0) {Figure check};
+\node[b] (ans) at (5.5,-1.9) {Popularised, sourced answer};
+\draw[a] (txt) -- node[above]{LLM} (kg);
+\draw[a] (q) -- (ag);
+\draw[a, <->] (ag) -- node[left]{search} (kg);
+\draw[a, <->] (ag.north east) -- node[below right, pos=0.35, inner sep=1pt]{tools} (db.south west);
+\draw[a] (ag) -- (chk);
+\draw[a] (chk) -- node[right]{ok} (ans);
+\draw[a, dashed] ([xshift=2mm]chk.south west) to[out=-115, in=-65] node[below, inner sep=1.5pt]{unsourced figure: retry} ([xshift=-2mm]ag.south east);
+\end{tikzpicture}
+\caption{DECODE architecture. Concepts come from an LLM-built knowledge graph, figures from
+deterministic tools; a final check rejects any figure no source supports.}
+\label{fig:arch}
+\end{figure}
+
+\paragraph{Knowledge-graph construction.} Ten short course documents (supply and demand, elasticity,
+inflation, monetary and fiscal policy, unemployment, GDP, market structures, externalities, trade) are
+split into \nChunks{} overlapping chunks. For each chunk, an LLM (Claude Haiku 5.5) extracts typed entities
+(concept, indicator, policy, institution, theory\dots) and directed relations with a short description
+and a strength, using \emph{only} the text. Duplicates are merged by name normalisation; every node and
+edge keeps the ids of the chunks it comes from, which makes answers traceable. Following
+GraphRAG~\cite{edge2024graphrag}, Louvain communities~\cite{blondel2008louvain} are detected and
+summarised by the LLM. The resulting graph has \nEntities{} entities, \nRelations{} relations and
+\nCommunities{} communities.
+
+\paragraph{Graph retrieval.} A question is linked to entities by exact name matching, then by BM25 over
+entity descriptions~\cite{robertson2009bm25}; the 2-hop neighbourhood is expanded and edges are ranked by
+weight, distance to the seeds and lexical overlap. The context returned to the LLM contains the linked
+entities, up to 25 typed relations with their source ids, the relevant community summaries and the
+source passages. Multi-hop questions (e.g.\ \emph{ECB $\to$ interest rates $\to$ demand $\to$ inflation
+$\to$ unemployment}) are answered by chaining these relations.
+
+\paragraph{Independent statistics database and tools.} Official INSEE series for France (CPI inflation,
+real GDP growth, ILO unemployment, 2015--2025) are stored in a separate table, with unit and source per
+row. The agent never computes: a \texttt{query\_statistics} tool returns raw series or exact aggregates
+(mean, min/max and their year, change in points, compound growth) and reports missing years; a
+sandboxed \texttt{calculator} evaluates any other expression.
+
+\paragraph{Agent and constraint-based generation.} The agent is a Claude model with native tool use
+(at most six tool rounds). Its system prompt imposes popularisation constraints: a one- or two-sentence
+\emph{In short} answer, an explanation of at most 120 words with short sentences, one everyday example,
+every technical term defined, every figure given with year, unit and source, and three \emph{key terms}.
+
+\paragraph{Numerical-faithfulness check.} Before an answer is displayed, a deterministic module extracts
+all its numbers (handling decimal commas, percentages and rounding) and checks that each one appears in
+the question or in a tool output; dates and small counts are ignored. If an unsupported figure remains,
+the agent receives it back with the instruction to obtain it from a tool or remove it, and rewrites its
+answer once. The same check is applied to every baseline, which yields an automatic, judge-free measure
+of numerical hallucination.
+
+\section{Demonstration}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_demo.png}
+\caption{\emph{Ask DECODE} view (excerpt): popularised answer, figure-check badge and the first step of
+the reasoning trace (INSEE query returning the exact compound increase).}
+\label{fig:demo}
+\end{figure}
+The demo is a web application (Streamlit) with five views.
+\textbf{Ask DECODE} (Figure~\ref{fig:demo}): a chat with example questions of three kinds (concept, multi-step reasoning,
+statistics). Under each answer, a badge reports the figure check, and an expandable trace replays the
+reasoning step by step: the knowledge-graph search with the \emph{sub-graph actually given to the LLM}
+drawn interactively (seed concepts highlighted), the statistics query with the retrieved series and the
+exact result, calculator calls and the verification outcome.
+\textbf{Compare systems}: the same question is sent to LLM-only, chunk RAG, GraphRAG and DECODE, with the
+same model and prompt, so visitors see in which cases the answer changes, and which figures are unsourced.
+\textbf{Knowledge graph}: the whole LLM-built graph, coloured by community, with the generated community
+summaries. \textbf{Evaluation} and \textbf{How it works} show the results below and the architecture.
+
+\emph{Scenario.} A visitor asks how much prices rose in France over 2021--2023 and how a savings account
+paying 3\% fared. The LLM-only system answers from memory; DECODE calls the database, obtains the
+compound increase computed exactly, uses the calculator for the real interest rate (Fisher relation),
+then explains it with a shopping-basket example and cites INSEE. A follow-up ``\emph{so why did the ECB
+raise its rates?}'' triggers a graph search and a causal explanation with its sources.
+
+\section{Evaluation}
+We compare five systems that share the same answer model (Claude Haiku 5.5) and popularisation prompt; only
+the grounding changes: \emph{LLM only}; \emph{Chunk RAG} (BM25 top-4 passages, statistics given as
+text); \emph{GraphRAG} (graph context, statistics as text, no tools); \emph{DECODE $-$ check} (agent without
+self-correction); and \emph{DECODE}. The test set has \nQuestions{} questions: 8 concepts, 8 multi-hop
+questions and 8 numeric questions whose expected figures we computed by hand from INSEE data.
+Correctness (0--2) and hallucination are graded by a stronger LLM judge (Claude Sonnet 5.5) against reference
+key points; numeric accuracy (expected figures present, within a tolerance) and the share of answers
+whose figures are all sourced are computed automatically, which limits judge bias.
+
+\begin{table}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\IfFileExists{\resdir table.tex}{\resizebox{\columnwidth}{!}{\input{\resdir table.tex}}}{\fbox{\TODO{run \texttt{python eval/run\_eval.py}}}}
+\caption{Results on \nQuestions{} questions (means). Halluc.: share of answers with a false fact (judge).
+Num.\ acc.: share of expected figures found (numeric questions). Faithful nums: share of answers whose
+figures are all supported by a source (automatic check).}
+\label{tab:res}
+\end{table}
+
+Table~\ref{tab:res} summarises the results. \textbf{(i) Grounding the agent pays off:} the two DECODE
+variants obtain the highest correctness (1.71 and 1.83 vs.\ 1.42--1.50) and key-point coverage
+(0.89--0.94 vs.\ 0.69--0.79); on multi-hop questions they reach 1.62, against 1.12 for chunk RAG, whose
+passages rarely contain a whole causal chain. \textbf{(ii) Figures:} the LLM alone finds only half of
+the expected figures and 4 of its 8 numeric answers contain a false fact, whereas every system given the
+INSEE data finds them (chunk RAG: 0.75). \textbf{(iii) Traceability comes from the self-check:} without
+it, only 67\% of the agent's answers have all their figures sourced; with it, 96\% (0.12 unsourced
+figures per answer vs.\ 0.62; LLM only: 42\% and 1.75). The check costs 1.7\,s and about 2,800 tokens
+per answer; the small drop in judged correctness (1.71 vs.\ 1.83) is within the noise of a 24-question
+test set. DECODE's answers are also the easiest to read (Flesch reading ease 65 vs.\ 57--62).
+
+\section{Limitations and ethics}
+The corpus (10 documents) and test set are small, and the statistics cover France and three indicators
+only; the LLM judge may be biased, which the automatic metrics partly offset. The figure check guarantees
+that numbers are \emph{sourced}, not that the reasoning around them is correct. DECODE explains
+mainstream textbook economics: contested policy questions need several viewpoints, which the current
+corpus does not provide, and answers are not financial advice.
+
+\emph{Use of generative AI.} Besides the LLMs that are part of the system, parts of the code, of the
+course documents used as corpus, of this paper and of the demo video were drafted with the help of an AI
+assistant (Claude) and then checked, run and revised by the authors. All reported results come from
+running the released code.
+
+\IfFileExists{ecai.bst}{}{\bibliographystyle{unsrtnat}}
+\bibliography{references}
+\end{document}

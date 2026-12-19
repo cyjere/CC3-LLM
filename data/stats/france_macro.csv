@@ -1,0 +1,32 @@
+indicator,country,year,value,unit,source
+inflation,FRA,2015,0.0,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2016,0.2,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2017,1.0,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2018,1.9,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2019,1.1,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2020,0.5,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2021,1.6,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2022,5.2,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2023,4.9,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2024,2.0,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2025,0.9,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+gdp_growth,FRA,2015,1.1,% (real GDP growth),INSEE - comptes nationaux base 2014
+gdp_growth,FRA,2016,1.1,% (real GDP growth),INSEE - comptes nationaux base 2014
+gdp_growth,FRA,2017,2.3,% (real GDP growth),INSEE - comptes nationaux base 2014
+gdp_growth,FRA,2018,1.8,% (real GDP growth),INSEE - comptes nationaux base 2014
+gdp_growth,FRA,2019,1.5,% (real GDP growth),INSEE - comptes nationaux base 2014
+gdp_growth,FRA,2020,-7.4,% (real GDP growth),INSEE - comptes nationaux base 2020
+gdp_growth,FRA,2021,6.9,% (real GDP growth),INSEE - comptes nationaux base 2020
+gdp_growth,FRA,2022,2.7,% (real GDP growth),INSEE - comptes nationaux base 2020
+gdp_growth,FRA,2023,1.6,% (real GDP growth),INSEE - comptes nationaux base 2020
+gdp_growth,FRA,2024,1.5,% (real GDP growth; semi-definitive),INSEE - comptes nationaux base 2020
+gdp_growth,FRA,2025,0.8,% (real GDP growth; provisional),INSEE - comptes nationaux base 2020
+unemployment,FRA,2015,10.3,% of labour force (ILO),INSEE - derived: 2024 rate + 2.9 pts below 2015 peak
+unemployment,FRA,2018,9.1,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2019,8.5,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2020,8.1,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2021,7.9,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2022,7.3,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2023,7.4,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2024,7.4,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2025,7.7,% of labour force (ILO),INSEE Premiere n°2096

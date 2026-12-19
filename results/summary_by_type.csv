@@ -1,0 +1,16 @@
+type,system,correctness,coverage,numeric_acc,num_faithful
+concept,decode,1.625,0.875,,0.875
+concept,decode_nocheck,2.0,1.0,,0.75
+concept,graphrag,1.25,0.667,,0.875
+concept,llm_only,1.375,0.708,,0.625
+concept,rag,1.625,0.875,,0.875
+multi_hop,decode,1.625,0.792,,1.0
+multi_hop,decode_nocheck,1.625,0.833,,0.875
+multi_hop,graphrag,1.25,0.708,,1.0
+multi_hop,llm_only,1.5,0.792,,0.625
+multi_hop,rag,1.125,0.625,,1.0
+numeric,decode,1.875,1.0,1.0,1.0
+numeric,decode_nocheck,1.875,1.0,1.0,0.375
+numeric,graphrag,2.0,1.0,1.0,0.625
+numeric,llm_only,1.375,0.562,0.5,0.0
+numeric,rag,1.5,0.75,0.75,0.5

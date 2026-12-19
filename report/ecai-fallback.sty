@@ -1,0 +1,24 @@
+% Minimal stand-in for the official ECAI class, ONLY so that paper.tex compiles when ecai.cls
+% is not present. For the submitted version, put the official ecai.cls (ECAI 2025 LaTeX kit)
+% next to paper.tex: it is picked up automatically and this file is then ignored.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{ecai-fallback}
+\RequirePackage[a4paper,top=2.2cm,bottom=2.4cm,left=1.8cm,right=1.8cm,columnsep=0.6cm]{geometry}
+\RequirePackage{times}
+\RequirePackage{environ}
+\RequirePackage[T1]{fontenc}
+\RequirePackage[numbers,sort&compress]{natbib}
+\newcommand{\paperid}[1]{}
+\newcommand{\fnms}[1]{#1}
+\newcommand{\snm}[1]{#1}
+\newcommand{\orcid}[1]{}
+\def\@ecaiauthors{}\def\@ecaiaddr{}
+\renewcommand{\author}[2][]{\ifx\@ecaiauthors\@empty\else\g@addto@macro\@ecaiauthors{, }\fi\g@addto@macro\@ecaiauthors{#2\textsuperscript{#1}}}
+\newcommand{\address}[2][]{\g@addto@macro\@ecaiaddr{\par\textsuperscript{#1}\,#2}}
+\newenvironment{frontmatter}{\gdef\ecai@abstract{}}{%
+  \twocolumn[{\centering{\LARGE\bfseries\@title\par}\vspace{0.8em}
+   {\large\@ecaiauthors\par}\vspace{0.3em}{\small\itshape\@ecaiaddr\par}\vspace{1em}
+   \begin{minipage}{0.86\textwidth}\small\textbf{Abstract.} \ecai@abstract\end{minipage}\par\vspace{1.4em}}]}
+\let\abstract\relax\let\endabstract\relax
+\NewEnviron{abstract}{\xdef\ecai@abstract{\unexpanded\expandafter{\BODY}}}
+\endinput
