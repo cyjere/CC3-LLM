@@ -82,4 +82,10 @@ app.py    interface Streamlit
 
 ## Limites
 
-Le corpus et le jeu de test sont petits. Le juge LLM peut être biaisé. Le score de Flesch est conçu pour l'anglais. Les statistiques ne couvrent que la France et trois indicateurs.
+Le prototype est volontairement petit, pour pouvoir vérifier chaque étape et relancer l'évaluation complète plusieurs fois : 10 fiches, 24 questions, et des séries INSEE pour la France sur trois indicateurs. Le juge LLM peut être biaisé, même si les mesures automatiques compensent en partie. Le score de Flesch convient ici parce que l'agent répond en anglais, mais il faudrait une autre formule pour des réponses en français.
+
+Pistes pour aller plus loin avec des données ouvertes :
+
+- un manuel libre comme OpenStax *Principles of Economics* (CC BY-NC-SA 4.0) à la place des fiches, et ses questions de révision pour agrandir le jeu de test ;
+- Eurostat pour les autres pays de l'UE, et les séries de la BCE ou de la Banque de France pour les taux d'intérêt ;
+- une partie des réponses notée à la main pour mesurer le biais du juge.

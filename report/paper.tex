@@ -182,12 +182,16 @@ figures per answer vs.\ 0.62; LLM only: 42\% and 1.75). The check costs 1.7\,s a
 per answer; the small drop in judged correctness (1.71 vs.\ 1.83) is within the noise of a 24-question
 test set. DECODE's answers are also the easiest to read (Flesch reading ease 65 vs.\ 57--62).
 
-\section{Limitations and ethics}
-The corpus (10 documents) and test set are small, and the statistics cover France and three indicators
-only; the LLM judge may be biased, which the automatic metrics partly offset. The figure check guarantees
-that numbers are \emph{sourced}, not that the reasoning around them is correct. DECODE explains
-mainstream textbook economics: contested policy questions need several viewpoints, which the current
-corpus does not provide, and answers are not financial advice.
+\section{Limitations and future work}
+We kept the prototype small on purpose, so that every step could be inspected and the full evaluation
+run several times: 10 course documents, \nQuestions{} test questions and INSEE series for France on three
+indicators. Open data would allow a larger version, at the cost of more LLM calls: an open textbook such
+as OpenStax \emph{Principles of Economics} (CC BY-NC-SA 4.0) for the graph and its review questions for the test
+set, Eurostat for other EU countries, and ECB or Banque de France series for interest rates. The LLM judge
+may be biased; the automatic metrics partly offset this, and grading a subset by hand would measure it.
+The figure check guarantees that numbers are \emph{sourced}, not that the reasoning around them is
+correct. DECODE explains mainstream textbook economics: contested policy questions need several
+viewpoints, and answers are not financial advice.
 
 \IfFileExists{ecai.bst}{}{\bibliographystyle{unsrtnat}}
 \bibliography{references}
