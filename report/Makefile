@@ -1,5 +1,5 @@
-# make        -> paper.pdf + requirements.pdf
-all: paper.pdf requirements.pdf
+# make -> paper.pdf
+all: paper.pdf
 %.pdf: %.tex
 	latexmk -pdf -interaction=nonstopmode $<
 clean:
