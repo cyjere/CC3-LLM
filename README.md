@@ -97,7 +97,7 @@ Le corpus compte 63 documents, environ 410 000 mots :
 | `insee_` | INSEE | définitions (IPC, chômage BIT, PIB), l'essentiel sur l'inflation |
 | `viepublique_` | vie-publique.fr | politique budgétaire, dette publique |
 
-Les textes de la Banque de France, de la BCE, de l'INSEE et de vie-publique ne sont pas sous licence libre : ils restent en local (voir `.gitignore`), seuls les fichiers `decode_` et `openstax_` sont versionnés.
+Les textes de la Banque de France, de la BCE, de l'INSEE et de vie-publique appartiennent à leurs auteurs et ne sont utilisés ici que dans le cadre de ce projet de cours.
 
 `stats/macro.csv` (colonnes indicator, country, year, value, unit, source) :
 
