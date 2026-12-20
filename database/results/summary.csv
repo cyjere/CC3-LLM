@@ -1,0 +1,6 @@
+system,correctness,coverage,hallucination,numeric_acc,num_faithful,unsupported_numbers,clarity,flesch,avg_sentence_len,format_ok,latency_s,tokens
+LLM only,1.278,0.614,0.093,0.312,0.815,0.741,4.111,62.004,10.812,0.796,5.485,1295.037
+Classic RAG,0.981,0.515,0.056,0.375,0.852,0.222,3.426,55.16,11.125,0.722,5.797,2938.611
+GraphRAG (no tools),0.907,0.423,0.0,0.875,0.852,0.167,2.778,58.876,11.503,0.5,6.136,7041.778
+DECODE w/o self-check,1.519,0.765,0.037,1.0,0.87,0.259,3.667,63.906,10.504,0.772,7.715,13976.722
+DECODE (graph + tools + check),1.444,0.688,0.019,1.0,1.0,0.0,3.574,62.962,10.436,0.753,8.233,15602.111

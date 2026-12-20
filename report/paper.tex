@@ -10,10 +10,10 @@
 
 \pagestyle{plain}
 
-\newcommand{\videourl}{\url{https://www.youtube.com/watch?v=1g1hOPYUTCE}}
+\newcommand{\videourl}{\url{https://www.youtube.com/watch?v=DKtQSCUybg8}}
 \newcommand{\codeurl}{\url{https://github.com/cyjere/CC3-LLM}}
 
-\IfFileExists{results/n_questions.tex}{\def\resdir{results/}}{\def\resdir{../results/}}
+\def\resdir{results/}
 \IfFileExists{\resdir graph_stats.tex}{\input{\resdir graph_stats.tex}}%
   {\def\nEntities{N}\def\nRelations{N}\def\nCommunities{N}\def\nChunks{20}}
 \IfFileExists{\resdir n_questions.tex}{\input{\resdir n_questions.tex}}{\def\nQuestions{24}}
@@ -37,11 +37,11 @@ is hard to follow. Large language models (LLMs) can explain it, but they halluci
 unreliable at arithmetic. We demonstrate \textbf{DECODE}, a conversational agent that popularises
 economics while keeping every claim traceable. DECODE (i)~builds a knowledge graph from raw course
 texts with an LLM, in the spirit of GraphRAG; (ii)~answers statistical questions with deterministic
-tools over an independent database of official INSEE figures; (iii)~writes under explicit
+tools over an independent database of official INSEE, Eurostat and ECB figures; (iii)~writes under explicit
 popularisation constraints; and (iv)~checks, before display, that every figure in its answer comes
 from a source, triggering one self-correction otherwise. The demo shows the agent's reasoning
 live (graph neighbourhood, tool calls, figure check) and compares it side by side with LLM-only,
-chunk-RAG and GraphRAG baselines on \nQuestions{} questions.
+chunk-RAG and GraphRAG baselines on \nQuestions{} questions, 30 of them taken from an open textbook.
 Video: \videourl. Code: \codeurl.
 \end{abstract}
 \end{frontmatter}
@@ -73,7 +73,7 @@ every reasoning step visible and compares four grounding strategies under the sa
   a/.style={-{Stealth[length=1.6mm]}, semithick}]
 \node[b, fill=gray!10] (txt) at (0,1.5) {Raw course texts};
 \node[b, fill=green!10] (kg) at (2.75,1.5) {Knowledge graph\\+ communities};
-\node[b, fill=blue!8] (db) at (5.5,1.5) {INSEE statistics database};
+\node[b, fill=blue!8] (db) at (5.5,1.5) {Statistics (INSEE, Eurostat, ECB)};
 \node[b] (q) at (0,0) {User question};
 \node[b, fill=orange!15] (ag) at (2.75,0) {DECODE agent (tool use)};
 \node[b, fill=red!8] (chk) at (5.5,0) {Figure check};
@@ -91,9 +91,10 @@ deterministic tools; a final check rejects any figure no source supports.}
 \label{fig:arch}
 \end{figure}
 
-\paragraph{Knowledge-graph construction.} Ten short course documents (supply and demand, elasticity,
-inflation, monetary and fiscal policy, unemployment, GDP, market structures, externalities, trade) are
-split into \nChunks{} overlapping chunks. For each chunk, an LLM (Claude Haiku 5.5) extracts typed entities
+\paragraph{Knowledge-graph construction.} The corpus has 63 documents: the open textbook OpenStax
+\emph{Principles of Economics} (34 chapters), 19 documents from the Banque de France, the ECB, INSEE and
+vie-publique.fr, and 10 short fiches written for the project. They are split into \nChunks{} overlapping
+chunks of 350 words. For each chunk, an LLM (Claude Haiku 5.5) extracts typed entities
 (concept, indicator, policy, institution, theory\dots) and directed relations with a short description
 and a strength, using \emph{only} the text. Duplicates are merged by name normalisation; every node and
 edge keeps the ids of the chunks it comes from, which makes answers traceable. Following
@@ -108,9 +109,10 @@ entities, up to 25 typed relations with their source ids, the relevant community
 source passages. Multi-hop questions (e.g.\ \emph{ECB $\to$ interest rates $\to$ demand $\to$ inflation
 $\to$ unemployment}) are answered by chaining these relations.
 
-\paragraph{Independent statistics database and tools.} Official INSEE series for France (CPI inflation,
-real GDP growth, ILO unemployment, 2015--2025) are stored in a separate table, with unit and source per
-row. The agent never computes: a \texttt{query\_statistics} tool returns raw series or exact aggregates
+\paragraph{Independent statistics database and tools.} Official series are stored in a separate table, with unit
+and source per row: INSEE for France (CPI inflation, real GDP growth, ILO unemployment, 2015--2025),
+Eurostat for 32 European countries (HICP inflation, growth, unemployment, public balance) and the ECB key
+rates. The agent never computes: a \texttt{query\_statistics} tool returns raw series or exact aggregates
 (mean, min/max and their year, change in points, compound growth) and reports missing years; a
 sandboxed \texttt{calculator} evaluates any other expression.
 
@@ -155,8 +157,9 @@ raise its rates?}'' triggers a graph search and a causal explanation with its so
 We compare five systems that share the same answer model (Claude Haiku 5.5) and popularisation prompt; only
 the grounding changes: \emph{LLM only}; \emph{Chunk RAG} (BM25 top-4 passages, statistics given as
 text); \emph{GraphRAG} (graph context, statistics as text, no tools); \emph{DECODE $-$ check} (agent without
-self-correction); and \emph{DECODE}. The test set has \nQuestions{} questions: 8 concepts, 8 multi-hop
-questions and 8 numeric questions whose expected figures we computed by hand from INSEE data.
+self-correction); and \emph{DECODE}. The test set has \nQuestions{} questions: 24 that we wrote (8 concepts, 8 multi-hop
+questions and 8 numeric questions whose expected figures we computed by hand from INSEE data) and 30
+review questions from the textbook, one per chapter, with the official answer as reference.
 Correctness (0--2) and hallucination are graded by a stronger LLM judge (Claude Sonnet 5.5) against reference
 key points; numeric accuracy (expected figures present, within a tolerance) and the share of answers
 whose figures are all sourced are computed automatically, which limits judge bias.
@@ -172,23 +175,26 @@ figures are all supported by a source (automatic check).}
 \end{table}
 
 Table~\ref{tab:res} summarises the results. \textbf{(i) Grounding the agent pays off:} the two DECODE
-variants obtain the highest correctness (1.71 and 1.83 vs.\ 1.42--1.50) and key-point coverage
-(0.89--0.94 vs.\ 0.69--0.79); on multi-hop questions they reach 1.62, against 1.12 for chunk RAG, whose
-passages rarely contain a whole causal chain. \textbf{(ii) Figures:} the LLM alone finds only half of
-the expected figures and 4 of its 8 numeric answers contain a false fact, whereas every system given the
-INSEE data finds them (chunk RAG: 0.75). \textbf{(iii) Traceability comes from the self-check:} without
-it, only 67\% of the agent's answers have all their figures sourced; with it, 96\% (0.12 unsourced
-figures per answer vs.\ 0.62; LLM only: 42\% and 1.75). The check costs 1.7\,s and about 2,800 tokens
-per answer; the small drop in judged correctness (1.71 vs.\ 1.83) is within the noise of a 24-question
-test set. DECODE's answers are also the easiest to read (Flesch reading ease 65 vs.\ 57--62).
+variants obtain the highest correctness (1.44 and 1.52 vs.\ 0.91--1.28) and key-point coverage
+(0.69--0.77 vs.\ 0.42--0.61). The gain is largest on numeric questions, where DECODE scores 2.00 against
+1.25 for the LLM alone, which finds only 31\% of the expected figures. On textbook questions it is small
+(1.30--1.37 vs.\ 1.20): the model already knows textbook economics, and retrieval mostly adds sources.
+\textbf{(ii) Fewer false facts:} one DECODE answer out of \nQuestions{} contains a false fact; the LLM
+alone has five, all on numeric questions. \textbf{(iii) Traceability comes from the
+self-check:} it raises the share of answers whose figures are all sourced from 87\% to 100\%, for
+0.5\,s and about 1,600 tokens per answer; the drop in judged correctness (1.44 vs.\ 1.52) is within the
+noise of the test set. The judge finds the answers of the LLM alone slightly clearer (4.1 vs.\ 3.6 out of 5).
+
+\paragraph{Effect of corpus size.} Chunk RAG and GraphRAG score below the LLM alone. On the 24 questions
+we wrote, they reach 1.42 and 1.50 with a small corpus made of the project fiches only (20 chunks), but
+1.08 and 1.17 with the full corpus: their single retrieval step returns many passages about the US
+economy from the textbook, and the GraphRAG context grows to about 7,000 tokens. DECODE, which queries
+the graph several times, goes from 1.71 to 1.62.
 
 \section{Limitations and future work}
-We kept the prototype small on purpose, so that every step could be inspected and the full evaluation
-run several times: 10 course documents, \nQuestions{} test questions and INSEE series for France on three
-indicators. Open data would allow a larger version, at the cost of more LLM calls: an open textbook such
-as OpenStax \emph{Principles of Economics} (CC BY-NC-SA 4.0) for the graph and its review questions for the test
-set, Eurostat for other EU countries, and ECB or Banque de France series for interest rates. The LLM judge
-may be biased; the automatic metrics partly offset this, and grading a subset by hand would measure it.
+The test set is small (\nQuestions{} questions), so differences of about 0.1 are within noise; the
+1,251 review questions of the textbook would give a larger one. The LLM judge may be biased: it sometimes disputes figures that match
+the INSEE table. The automatic metrics partly offset this, and grading a subset by hand would measure it.
 The figure check guarantees that numbers are \emph{sourced}, not that the reasoning around them is
 correct. DECODE explains mainstream textbook economics: contested policy questions need several
 viewpoints, and answers are not financial advice.

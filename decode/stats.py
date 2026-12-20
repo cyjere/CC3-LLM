@@ -12,6 +12,18 @@ from . import config
 OPERATIONS = ["series", "mean", "sum", "min", "max", "change", "cumulative_growth", "argmax", "argmin"]
 
 
+def _indicators(csv_path=config.STATS_CSV):
+    """Indicators available in the statistics table, with their unit."""
+    try:
+        df = pd.read_csv(csv_path, usecols=["indicator", "unit"]).drop_duplicates("indicator")
+    except (FileNotFoundError, ValueError):
+        return ["inflation", "gdp_growth", "unemployment"], ""
+    return list(df.indicator), "; ".join(f"{i} ({u})" for i, u in zip(df.indicator, df.unit))
+
+
+INDICATORS, _INDICATOR_TEXT = _indicators()
+
+
 class StatsDB:
     def __init__(self, csv_path=config.STATS_CSV):
         self.df = pd.read_csv(csv_path)
@@ -93,14 +105,15 @@ def calculator(expression: str) -> dict:
 
 STATS_TOOLS = [
     {"name": "query_statistics",
-     "description": ("Look up official macroeconomic statistics (INSEE) and compute aggregates exactly. "
-                     "ALWAYS use this tool for any figure or calculation about real data; never compute yourself. "
-                     "Indicators: inflation (annual CPI change, %), gdp_growth (real GDP growth, %), "
-                     "unemployment (ILO rate, %). Country code FRA. Operations: series (raw values), mean, sum, "
-                     "min, max, argmax/argmin (year of max/min), change (last minus first, in points), "
-                     "cumulative_growth (compound % growth over the period)."),
+     "description": ("Look up official macroeconomic statistics (INSEE, Eurostat, ECB) and compute aggregates "
+                     "exactly. ALWAYS use this tool for any figure or calculation about real data; never compute "
+                     f"yourself. Indicators: {_INDICATOR_TEXT}. Countries: ISO 3-letter codes (FRA, DEU, ITA, "
+                     "ESP...), EU27 and EA20 for the aggregates; ECB rates use EA20. For France, inflation is the "
+                     "INSEE CPI. Operations: series (raw values), mean, sum, min, max, argmax/argmin (year of "
+                     "max/min), change (last minus first, in points), cumulative_growth (compound % growth over "
+                     "the period)."),
      "input_schema": {"type": "object", "properties": {
-         "indicator": {"type": "string", "enum": ["inflation", "gdp_growth", "unemployment"]},
+         "indicator": {"type": "string", "enum": INDICATORS},
          "operation": {"type": "string", "enum": OPERATIONS},
          "country": {"type": "string", "default": "FRA"},
          "start_year": {"type": "integer"}, "end_year": {"type": "integer"}},

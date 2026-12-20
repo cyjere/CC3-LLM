@@ -1,26 +1,567 @@
 [
- {"id":"c1","type":"concept","question":"What is the price elasticity of demand?","key_points":["percentage change in quantity demanded divided by percentage change in price","elastic if absolute value > 1, inelastic if < 1","necessities (fuel, tobacco, food) tend to be inelastic"]},
- {"id":"c2","type":"concept","question":"What is the difference between nominal GDP and real GDP?","key_points":["nominal GDP is measured at current prices","real GDP is measured at constant/chained prices","real GDP removes the effect of inflation (GDP deflator links them)"]},
- {"id":"c3","type":"concept","question":"What is a Pigouvian tax?","key_points":["a tax equal to the external cost of an activity","used to correct a negative externality such as pollution","a carbon tax is an example"]},
- {"id":"c4","type":"concept","question":"What is comparative advantage?","key_points":["producing a good at a lower opportunity cost than others","introduced by David Ricardo","countries gain from specialising and trading even without absolute advantage"]},
- {"id":"c5","type":"concept","question":"How is the unemployment rate measured in France?","key_points":["ILO definition: without a job, available, actively looking for work","measured by INSEE with the Labour Force Survey (enquete Emploi)","expressed as a share of the labour force (employed + unemployed)"]},
- {"id":"c6","type":"concept","question":"What is the difference between the budget deficit and the public debt?","key_points":["the deficit is the yearly gap between spending and revenue (a flow)","the debt is the accumulated stock owed by the government","both are usually expressed as a percentage of GDP (EU reference 3% and 60%)"]},
- {"id":"c7","type":"concept","question":"What is a deadweight loss?","key_points":["a reduction in total surplus (economic welfare)","caused by price controls, taxes or monopoly that move the market away from equilibrium"]},
- {"id":"c8","type":"concept","question":"What are public goods and why does the market under-provide them?","key_points":["non-rival and non-excludable","free-rider problem: people can benefit without paying","therefore usually financed by taxes"]},
- {"id":"m1","type":"multi_hop","question":"Why does the European Central Bank raise interest rates when inflation is high, and what side effect can this have on unemployment?","key_points":["higher rates make borrowing more expensive","credit, investment and aggregate demand slow down, so inflation falls","short-run trade-off (Phillips curve): unemployment can rise"]},
- {"id":"m2","type":"multi_hop","question":"Who pays most of a tax on tobacco, and why?","key_points":["consumers bear most of the tax","because demand for tobacco is inelastic","the less elastic side of the market bears the larger share (tax incidence)"]},
- {"id":"m3","type":"multi_hop","question":"What type of inflation was caused by the 2022 energy price shock, and through which mechanism?","key_points":["cost-push inflation","higher energy prices raise production costs","firms pass higher costs on to consumer prices"]},
- {"id":"m4","type":"multi_hop","question":"How can an expansionary fiscal policy reduce unemployment?","key_points":["more public spending or tax cuts raise aggregate demand","higher demand raises GDP/output (fiscal multiplier)","stronger growth reduces cyclical unemployment (Okun's law)"]},
- {"id":"m5","type":"multi_hop","question":"Why is a monopoly usually worse for consumers than perfect competition?","key_points":["monopoly sets price above marginal cost","it produces a lower quantity","this creates a deadweight loss; competition authorities fight abuses"]},
- {"id":"m6","type":"multi_hop","question":"How is a carbon tax linked to the idea of market failure?","key_points":["CO2 emissions are a negative externality not reflected in prices","the market overproduces the polluting good (market failure)","a carbon tax is a Pigouvian tax that makes polluters pay the external cost; alternative: emissions trading (EU ETS)"]},
- {"id":"m7","type":"multi_hop","question":"What happens to French exports and to inflation when the euro depreciates?","key_points":["French exports become cheaper abroad (trade balance can improve)","imports become more expensive","this raises imported inflation"]},
- {"id":"m8","type":"multi_hop","question":"Why do savers lose from inflation while some borrowers gain, and how does this relate to the real interest rate?","key_points":["inflation reduces purchasing power of money/savings","the real value of fixed-rate debt falls, helping borrowers","real interest rate = nominal interest rate - inflation (Fisher relation)"]},
- {"id":"n1","type":"numeric","question":"What was the inflation rate in France in 2022?","key_points":["5.2% annual average CPI change (INSEE)"],"expected_numbers":[5.2],"tolerance":0.05},
- {"id":"n2","type":"numeric","question":"What was the average annual inflation rate in France between 2015 and 2019?","key_points":["about 0.84% (mean of 0.0, 0.2, 1.0, 1.9, 1.1)"],"expected_numbers":[0.84],"tolerance":0.015},
- {"id":"n3","type":"numeric","question":"By how many percentage points did the unemployment rate in France change between 2018 and 2024?","key_points":["fell by 1.7 points (9.1% to 7.4%)"],"expected_numbers":[1.7],"tolerance":0.05,"sign_free":true},
- {"id":"n4","type":"numeric","question":"Taking 2020 and 2021 together, what was the cumulative real GDP growth of France?","key_points":["about -1.0%: -7.4% in 2020 then +6.9% in 2021 (compound), GDP still slightly below 2019"],"expected_numbers":[1.01],"tolerance":0.06,"sign_free":true},
- {"id":"n5","type":"numeric","question":"In which year between 2015 and 2025 was inflation highest in France, and what was its value?","key_points":["2022, with 5.2%"],"expected_numbers":[2022,5.2],"tolerance":0.05},
- {"id":"n6","type":"numeric","question":"By how much did consumer prices rise in total in France over 2021, 2022 and 2023 combined (compounded)?","key_points":["about +12.1% (1.016 x 1.052 x 1.049 - 1)"],"expected_numbers":[12.12],"tolerance":0.1},
- {"id":"n7","type":"numeric","question":"How much did French real GDP change in 2020, and why?","key_points":["-7.4% (INSEE, base 2020)","because of the Covid-19 lockdowns"],"expected_numbers":[7.4],"tolerance":0.05,"sign_free":true},
- {"id":"n8","type":"numeric","question":"In 2023, a French savings account paid a 3% interest rate. Given inflation that year, what was its approximate real interest rate?","key_points":["inflation 2023 = 4.9%","real rate ~ 3 - 4.9 = -1.9% (Fisher relation): savers lost purchasing power"],"expected_numbers":[1.9],"tolerance":0.1,"sign_free":true}
+ {
+  "id": "c1",
+  "type": "concept",
+  "question": "What is the price elasticity of demand?",
+  "key_points": [
+   "percentage change in quantity demanded divided by percentage change in price",
+   "elastic if absolute value > 1, inelastic if < 1",
+   "necessities (fuel, tobacco, food) tend to be inelastic"
+  ]
+ },
+ {
+  "id": "c2",
+  "type": "concept",
+  "question": "What is the difference between nominal GDP and real GDP?",
+  "key_points": [
+   "nominal GDP is measured at current prices",
+   "real GDP is measured at constant/chained prices",
+   "real GDP removes the effect of inflation (GDP deflator links them)"
+  ]
+ },
+ {
+  "id": "c3",
+  "type": "concept",
+  "question": "What is a Pigouvian tax?",
+  "key_points": [
+   "a tax equal to the external cost of an activity",
+   "used to correct a negative externality such as pollution",
+   "a carbon tax is an example"
+  ]
+ },
+ {
+  "id": "c4",
+  "type": "concept",
+  "question": "What is comparative advantage?",
+  "key_points": [
+   "producing a good at a lower opportunity cost than others",
+   "introduced by David Ricardo",
+   "countries gain from specialising and trading even without absolute advantage"
+  ]
+ },
+ {
+  "id": "c5",
+  "type": "concept",
+  "question": "How is the unemployment rate measured in France?",
+  "key_points": [
+   "ILO definition: without a job, available, actively looking for work",
+   "measured by INSEE with the Labour Force Survey (enquete Emploi)",
+   "expressed as a share of the labour force (employed + unemployed)"
+  ]
+ },
+ {
+  "id": "c6",
+  "type": "concept",
+  "question": "What is the difference between the budget deficit and the public debt?",
+  "key_points": [
+   "the deficit is the yearly gap between spending and revenue (a flow)",
+   "the debt is the accumulated stock owed by the government",
+   "both are usually expressed as a percentage of GDP (EU reference 3% and 60%)"
+  ]
+ },
+ {
+  "id": "c7",
+  "type": "concept",
+  "question": "What is a deadweight loss?",
+  "key_points": [
+   "a reduction in total surplus (economic welfare)",
+   "caused by price controls, taxes or monopoly that move the market away from equilibrium"
+  ]
+ },
+ {
+  "id": "c8",
+  "type": "concept",
+  "question": "What are public goods and why does the market under-provide them?",
+  "key_points": [
+   "non-rival and non-excludable",
+   "free-rider problem: people can benefit without paying",
+   "therefore usually financed by taxes"
+  ]
+ },
+ {
+  "id": "m1",
+  "type": "multi_hop",
+  "question": "Why does the European Central Bank raise interest rates when inflation is high, and what side effect can this have on unemployment?",
+  "key_points": [
+   "higher rates make borrowing more expensive",
+   "credit, investment and aggregate demand slow down, so inflation falls",
+   "short-run trade-off (Phillips curve): unemployment can rise"
+  ]
+ },
+ {
+  "id": "m2",
+  "type": "multi_hop",
+  "question": "Who pays most of a tax on tobacco, and why?",
+  "key_points": [
+   "consumers bear most of the tax",
+   "because demand for tobacco is inelastic",
+   "the less elastic side of the market bears the larger share (tax incidence)"
+  ]
+ },
+ {
+  "id": "m3",
+  "type": "multi_hop",
+  "question": "What type of inflation was caused by the 2022 energy price shock, and through which mechanism?",
+  "key_points": [
+   "cost-push inflation",
+   "higher energy prices raise production costs",
+   "firms pass higher costs on to consumer prices"
+  ]
+ },
+ {
+  "id": "m4",
+  "type": "multi_hop",
+  "question": "How can an expansionary fiscal policy reduce unemployment?",
+  "key_points": [
+   "more public spending or tax cuts raise aggregate demand",
+   "higher demand raises GDP/output (fiscal multiplier)",
+   "stronger growth reduces cyclical unemployment (Okun's law)"
+  ]
+ },
+ {
+  "id": "m5",
+  "type": "multi_hop",
+  "question": "Why is a monopoly usually worse for consumers than perfect competition?",
+  "key_points": [
+   "monopoly sets price above marginal cost",
+   "it produces a lower quantity",
+   "this creates a deadweight loss; competition authorities fight abuses"
+  ]
+ },
+ {
+  "id": "m6",
+  "type": "multi_hop",
+  "question": "How is a carbon tax linked to the idea of market failure?",
+  "key_points": [
+   "CO2 emissions are a negative externality not reflected in prices",
+   "the market overproduces the polluting good (market failure)",
+   "a carbon tax is a Pigouvian tax that makes polluters pay the external cost; alternative: emissions trading (EU ETS)"
+  ]
+ },
+ {
+  "id": "m7",
+  "type": "multi_hop",
+  "question": "What happens to French exports and to inflation when the euro depreciates?",
+  "key_points": [
+   "French exports become cheaper abroad (trade balance can improve)",
+   "imports become more expensive",
+   "this raises imported inflation"
+  ]
+ },
+ {
+  "id": "m8",
+  "type": "multi_hop",
+  "question": "Why do savers lose from inflation while some borrowers gain, and how does this relate to the real interest rate?",
+  "key_points": [
+   "inflation reduces purchasing power of money/savings",
+   "the real value of fixed-rate debt falls, helping borrowers",
+   "real interest rate = nominal interest rate - inflation (Fisher relation)"
+  ]
+ },
+ {
+  "id": "n1",
+  "type": "numeric",
+  "question": "What was the inflation rate in France in 2022?",
+  "key_points": [
+   "5.2% annual average CPI change (INSEE)"
+  ],
+  "expected_numbers": [
+   5.2
+  ],
+  "tolerance": 0.05
+ },
+ {
+  "id": "n2",
+  "type": "numeric",
+  "question": "What was the average annual inflation rate in France between 2015 and 2019?",
+  "key_points": [
+   "about 0.84% (mean of 0.0, 0.2, 1.0, 1.9, 1.1)"
+  ],
+  "expected_numbers": [
+   0.84
+  ],
+  "tolerance": 0.015
+ },
+ {
+  "id": "n3",
+  "type": "numeric",
+  "question": "By how many percentage points did the unemployment rate in France change between 2018 and 2024?",
+  "key_points": [
+   "fell by 1.7 points (9.1% to 7.4%)"
+  ],
+  "expected_numbers": [
+   1.7
+  ],
+  "tolerance": 0.05,
+  "sign_free": true
+ },
+ {
+  "id": "n4",
+  "type": "numeric",
+  "question": "Taking 2020 and 2021 together, what was the cumulative real GDP growth of France?",
+  "key_points": [
+   "about -1.0%: -7.4% in 2020 then +6.9% in 2021 (compound), GDP still slightly below 2019"
+  ],
+  "expected_numbers": [
+   1.01
+  ],
+  "tolerance": 0.06,
+  "sign_free": true
+ },
+ {
+  "id": "n5",
+  "type": "numeric",
+  "question": "In which year between 2015 and 2025 was inflation highest in France, and what was its value?",
+  "key_points": [
+   "2022, with 5.2%"
+  ],
+  "expected_numbers": [
+   2022,
+   5.2
+  ],
+  "tolerance": 0.05
+ },
+ {
+  "id": "n6",
+  "type": "numeric",
+  "question": "By how much did consumer prices rise in total in France over 2021, 2022 and 2023 combined (compounded)?",
+  "key_points": [
+   "about +12.1% (1.016 x 1.052 x 1.049 - 1)"
+  ],
+  "expected_numbers": [
+   12.12
+  ],
+  "tolerance": 0.1
+ },
+ {
+  "id": "n7",
+  "type": "numeric",
+  "question": "How much did French real GDP change in 2020, and why?",
+  "key_points": [
+   "-7.4% (INSEE, base 2020)",
+   "because of the Covid-19 lockdowns"
+  ],
+  "expected_numbers": [
+   7.4
+  ],
+  "tolerance": 0.05,
+  "sign_free": true
+ },
+ {
+  "id": "n8",
+  "type": "numeric",
+  "question": "In 2023, a French savings account paid a 3% interest rate. Given inflation that year, what was its approximate real interest rate?",
+  "key_points": [
+   "inflation 2023 = 4.9%",
+   "real rate ~ 3 - 4.9 = -1.9% (Fisher relation): savers lost purchasing power"
+  ],
+  "expected_numbers": [
+   1.9
+  ],
+  "tolerance": 0.1,
+  "sign_free": true
+ },
+ {
+  "id": "t1",
+  "type": "textbook",
+  "question": "A computer systems engineer could paint her house, but it makes more sense for her to hire a painter to do it. Explain why.",
+  "key_points": [
+   "The engineer is better at computer science than at painting.",
+   "Thus, his time is better spent working for pay at his job and paying a painter to paint his house.",
+   "Of course, this assumes he does not paint his house for fun!"
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 1 (What Is Economics, and Why Is It Important?)"
+ },
+ {
+  "id": "t2",
+  "type": "textbook",
+  "question": "Would a research study on the effects of soft drink consumption on children’s cognitive development be a positive or normative statement?",
+  "key_points": [
+   "Assuming that the study is not taking an explicit position about whether soft drink consumption is good or bad, but just reporting the science, it would be considered positive."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 2 (Confronting Objections to the Economic Approach)"
+ },
+ {
+  "id": "t3",
+  "type": "textbook",
+  "question": "Why do economists use the ceteris paribus assumption?",
+  "key_points": [
+   "To make it easier to analyze complex problems.",
+   "Ceteris paribus allows you to look at the effect of one factor at a time on what it is you are trying to analyze.",
+   "When you have analyzed all the factors individually, you add the results together to get the final answer."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 3 (Shifts in Demand and Supply for Goods and Services)"
+ },
+ {
+  "id": "t4",
+  "type": "textbook",
+  "question": "Why is a living wage considered a price floor? Does imposing a living wage have the same outcome as a minimum wage?",
+  "key_points": [
+   "Since a living wage is a suggested minimum wage, it acts like a price floor (assuming, of course, that it is followed).",
+   "If the living wage is binding, it will cause an excess supply of labor at that wage rate."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 4 (Demand and Supply at Work in Labor Markets)"
+ },
+ {
+  "id": "t5",
+  "type": "textbook",
+  "question": "Why is the demand curve with constant unitary elasticity concave?",
+  "key_points": [
+   "The demand curve with constant unitary elasticity is concave because the absolute value of declines in price are not identical.",
+   "The left side of the curve starts with high prices, and then price falls by smaller amounts as it goes down toward the right side.",
+   "This results in a slope of demand that is steeper on the left but flatter on the right, creating a curved, concave shape."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 5 (Polar Cases of Elasticity and Constant Elasticity)"
+ },
+ {
+  "id": "t6",
+  "type": "textbook",
+  "question": "As a college student you work at a part-time job, but your parents also send you a monthly “allowance.” Suppose one month your parents forgot to send the check. Show graphically how your budget constraint is affected. Assuming you only buy normal goods, what would happen to your purchases of goods?",
+  "key_points": [
+   "This is a negative income effect.",
+   "Because your parents’ check failed to arrive, your monthly income is less than normal and your budget constraint shifts in toward the origin.",
+   "If you only buy normal goods, the decrease in your income means you will buy less of every product."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 6 (How Changes in Income and Prices Affect Consumption Choices)"
+ },
+ {
+  "id": "t7",
+  "type": "textbook",
+  "question": "A market in perfect competition is in long-run equilibrium. What happens to the market if labor unions are able to increase wages for workers?",
+  "key_points": [
+   "When wages increase, costs of production increase.",
+   "Some firms would now be making economic losses and would shut down.",
+   "The supply curve then starts shifting to the left, pushing the market price up."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 8 (Entry and Exit Decisions in the Long Run)"
+ },
+ {
+  "id": "t8",
+  "type": "textbook",
+  "question": "Imagine a monopolist could charge a different price to every customer based on how much the customer is willing to pay. How would this affect monopoly profits?",
+  "key_points": [
+   "This scenario is called “perfect price discrimination.” The result would be that the monopolist would produce more output, the same amount in fact as would be produced by a perfectly competitive industry.",
+   "However, there would be no consumer surplus since each buyer is paying exactly what they think the product is worth.",
+   "Therefore, the monopolist would be earning the maximum possible profits."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 9 (How a Profit-Maximizing Monopoly Chooses Output and Price)"
+ },
+ {
+  "id": "t9",
+  "type": "textbook",
+  "question": "Suppose that, due to a successful advertising campaign, a monopolistic competitor experiences an increase in demand for its product. How will that affect the price it charges and the quantity it supplies?",
+  "key_points": [
+   "An increase in demand will manifest itself as a rightward shift in the demand curve, and a rightward shift in marginal revenue.",
+   "The shift in marginal revenue will cause a movement up the marginal cost curve to the new intersection between MR and MC at a higher level of output.",
+   "The new price can be read by drawing a line up from the new output level to the new demand curve, and then over to the vertical axis."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 10 (Monopolistic Competition)"
+ },
+ {
+  "id": "t10",
+  "type": "textbook",
+  "question": "What might some of the negatives of deregulation be?",
+  "key_points": [
+   "More choice can sometimes make for difficult decisions—not knowing if you got the best plan for your situation, for example.",
+   "Some phone service providers are less reliable than AT&T used to be."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 11 (The Great Deregulation Experiment)"
+ },
+ {
+  "id": "t11",
+  "type": "textbook",
+  "question": "An emissions tax on a quantity of emissions from a firm is not a command-and-control approach to reducing pollution. Why?",
+  "key_points": [
+   "Even though state or local governments impose these taxes, a company has the flexibility to adopt technologies that will help it avoid the tax."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 12 (Market-Oriented Environmental Tools)"
+ },
+ {
+  "id": "t12",
+  "type": "textbook",
+  "question": "Do market demand curves reflect positive externalities? Why or why not?",
+  "key_points": [
+   "A market demand curve reflects only the private benefits of those who are consuming the product.",
+   "Positive externalities are benefits that spill over to third parties, so they create social benefits, and are not captured by a market (or private benefit) demand curve."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 13 (Investments in Innovation)"
+ },
+ {
+  "id": "t13",
+  "type": "textbook",
+  "question": "Do countries with a higher percentage of unionized workers usually have less growth in productivity because of strikes and other disruptions caused by the unions? Why or why not?",
+  "key_points": [
+   "From a social point of view, the benefits of unions and the costs seem to counterbalance.",
+   "There is no evidence that in countries with a higher percentage of unionized workers, the economies grow more or less slowly."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 14 (The Theory of Labor Markets)"
+ },
+ {
+  "id": "t14",
+  "type": "textbook",
+  "question": "How does the TANF attempt to loosen the poverty trap?",
+  "key_points": [
+   "TANF attempts to loosen the poverty trap by providing incentives to work in other ways.",
+   "Specifically, it requires that people work (or complete their education) as a condition of receiving TANF benefits, and it places a time limit on benefits."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 15 (The Safety Net)"
+ },
+ {
+  "id": "t15",
+  "type": "textbook",
+  "question": "Why is it difficult to measure health outcomes?",
+  "key_points": [
+   "It is almost impossible to distinguish whether a health outcome such as life expectancy was the result of personal preferences that might affect health and longevity, such as diet, exercise, certain risky behavior, and consumption of certain items like tobacco, or the result of expenditures on health care (for example, annual check-ups)."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 16 (Insurance and Imperfect Information)"
+ },
+ {
+  "id": "t16",
+  "type": "textbook",
+  "question": "Which has a higher average return over time: stocks, bonds, or a savings account? Explain your answer.",
+  "key_points": [
+   "Over a sustained period of time, stocks have an average return higher than bonds, and bonds have an average return higher than a savings account.",
+   "This is because in any given year the value of a savings account changes very little.",
+   "In contrast, stock values can grow or decline by a very large amount (for example, the S&P 500 increased 26% in 2009 after declining 37% in 2008."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 17 (How Households Supply Financial Capital)"
+ },
+ {
+  "id": "t17",
+  "type": "textbook",
+  "question": "Based on the theory of rational ignorance, what should we expect to happen to voter turnout as the internet makes information easier to obtain?",
+  "key_points": [
+   "All other things being equal, voter turnout should increase as the cost of casting an informed vote decreases."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 18 (Voter Participation and Costs of Elections)"
+ },
+ {
+  "id": "t18",
+  "type": "textbook",
+  "question": "Is it possible for GDP to rise while at the same time per capita GDP is falling? Is it possible for GDP to fall while per capita GDP is rising?",
+  "key_points": [
+   "The answer to both questions depends on whether GDP is growing faster or slower than population.",
+   "If population grows faster than GDP, GDP increases, while GDP per capita decreases.",
+   "If GDP falls, but population falls faster, then GDP decreases, while GDP per capita increases."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 19 (Comparing GDP among Countries)"
+ },
+ {
+  "id": "t19",
+  "type": "textbook",
+  "question": "List the areas where government policy can help economic growth.",
+  "key_points": [
+   "Public education, low investment taxes, funding for infrastructure projects, special economic zones"
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 20 (Components of Economic Growth)"
+ },
+ {
+  "id": "t20",
+  "type": "textbook",
+  "question": "Many college students graduate from college before they have found a job. When graduates begin to look for a job, they are counted as what category of unemployed?",
+  "key_points": [
+   "New entrants to the labor force, whether from college or otherwise, are counted as frictionally unemployed until they find a job."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 21 (What Causes Changes in Unemployment over the Long Run)"
+ },
+ {
+  "id": "t21",
+  "type": "textbook",
+  "question": "The Consumer Price Index is subject to the substitution bias and the quality/new goods bias. Are the Producer Price Index and the GDP Deflator also subject to these biases? Why or why not?",
+  "key_points": [
+   "The PPI is subject to those biases for essentially the same reasons as the CPI is.",
+   "The GDP deflator picks up prices of what is actually purchased that year, so there are no biases.",
+   "That is the advantage of using the GDP deflator over the CPI."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 22 (How to Measure Changes in the Cost of Living)"
+ },
+ {
+  "id": "t22",
+  "type": "textbook",
+  "question": "Why does a recession cause a trade deficit to increase?",
+  "key_points": [
+   "Incomes fall during a recession, and consumers buy fewer good, including imports."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 23 (The National Saving and Investment Identity)"
+ },
+ {
+  "id": "t23",
+  "type": "textbook",
+  "question": "Describe the mechanism by which demand creates its own supply.",
+  "key_points": [
+   "When consumers demand more goods than are available on the market, prices are driven higher and the additional opportunities for profit induce more suppliers to enter the market, producing an equivalent amount to that which is demanded."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 24 (Macroeconomic Perspectives on Demand and Supply)"
+ },
+ {
+  "id": "t24",
+  "type": "textbook",
+  "question": "Does Keynesian economics require government to set controls on prices, wages, or interest rates?",
+  "key_points": [
+   "Keynesian economics does not require microeconomic price controls of any sort.",
+   "It is true that many Keynesian economic prescriptions were for the government to influence the total amount of aggregate demand in the economy, often through government spending and tax cuts."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 25 (The Keynesian Perspective on Market Forces)"
+ },
+ {
+  "id": "t25",
+  "type": "textbook",
+  "question": "Do rational expectations tend to look back at past experience while adaptive expectations look ahead to the future? Explain your answer.",
+  "key_points": [
+   "No, this statement is false.",
+   "It would be more accurate to say that rational expectations seek to predict the future as accurately as possible, using all of past experience as a guide.",
+   "Adaptive expectations are largely backward looking; that is, they adapt as experience accumulates, but without attempting to look forward."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 26 (The Building Blocks of Neoclassical Analysis)"
+ },
+ {
+  "id": "t26",
+  "type": "textbook",
+  "question": "In many casinos, a person buys chips to use for gambling. Within the casino's walls, customers often can use these chips to buy food and drink or even a hotel room. Do chips in a gambling casino serve all three functions of money?",
+  "key_points": [
+   "As long as you remain within the walls of the casino, chips fit the definition of money; that is, they serve as a medium of exchange, a unit of account, and a store of value.",
+   "Chips do not work very well as money once you leave the casino, but many kinds of money do not work well in other areas.",
+   "For example, it is hard to spend money from Turkey or Brazil at your local supermarket or at the movie theater."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 27 (Defining Money by Its Functions)"
+ },
+ {
+  "id": "t27",
+  "type": "textbook",
+  "question": "Why is it important for the members of the Board of Governors of the Federal Reserve to have longer terms in office than elected officials, like the President?",
+  "key_points": [
+   "Longer terms insulate the Board from political forces.",
+   "Since the presidency can potentially change every four years, the Federal Reserve’s independence prevents drastic swings in monetary policy with every new administration and allows policy decisions to be made only on economic grounds."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 28 (The Federal Reserve Banking System and Central Banks)"
+ },
+ {
+  "id": "t28",
+  "type": "textbook",
+  "question": "Is a country for which imports and exports comprise a large fraction of the GDP more likely to adopt a flexible exchange rate or a fixed (hard peg) exchange rate?",
+  "key_points": [
+   "Variations in exchange rates, because they change import and export prices, disturb international trade flows.",
+   "When trade is a large part of a nation’s economic activity, government will find it more advantageous to fix exchange rates to minimize disruptions of trade flows."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 29 (Exchange Rate Policies)"
+ },
+ {
+  "id": "t29",
+  "type": "textbook",
+  "question": "When governments run budget surpluses, what is done with the extra funds?",
+  "key_points": [
+   "The funds can be used to pay down the national debt or else be refunded to the taxpayers."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 30 (Government Spending)"
+ },
+ {
+  "id": "t30",
+  "type": "textbook",
+  "question": "What are some steps the government can take to encourage research and development?",
+  "key_points": [
+   "The government can direct government spending to R&D.",
+   "It can also create tax incentives for business to invest in R&D."
+  ],
+  "source": "OpenStax Principles of Economics 3e, ch. 31 (Fiscal Policy, Investment, and Economic Growth)"
+ }
 ]

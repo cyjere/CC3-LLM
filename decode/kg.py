@@ -232,7 +232,7 @@ class KnowledgeGraph:
     @classmethod
     def load(cls, path=config.GRAPH_PATH):
         if not path.exists():
-            raise SystemExit(f"{path} not found. Run: python scripts/build_graph.py")
+            raise SystemExit(f"{path} not found. Run: python database/build_kb.py")
         d = json.loads(path.read_text(encoding="utf-8"))
         g = cls()
         g.nodes, g.chunks = d["nodes"], d["chunks"]

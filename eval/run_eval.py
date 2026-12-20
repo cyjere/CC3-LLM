@@ -2,6 +2,7 @@
 import argparse
 import json
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import pandas as pd
@@ -21,6 +22,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--systems", nargs="+", default=EVAL_SYSTEMS, choices=EVAL_SYSTEMS)
     ap.add_argument("--limit", type=int, default=None)
+    ap.add_argument("--workers", type=int, default=1, help="questions answered in parallel")
     ap.add_argument("--no-judge", action="store_true")
     ap.add_argument("--rejudge", action="store_true",
                     help="only re-grade the answers the judge failed on")
@@ -32,23 +34,29 @@ def main():
     if a.rejudge:
         return rejudge(qs, out_dir)
     bot = Decode()
-    rows = []
+    bot.graph._ensure_index()  # build the shared indexes before the threads start
+    bot._rag_index()
+
+    def run(q, s):
+        out = bot.answer(q["question"], s)
+        row = {"id": q["id"], "type": q["type"], "system": s, "latency_s": out["latency_s"],
+               "tokens": out["tokens"], "numeric_acc": numeric_correct(out["answer"], q),
+               "format_ok": format_ok(out["answer"]), **readability(out["answer"]),
+               "unsupported_numbers": len(out["verification"]["unsupported"]),
+               "num_faithful": float(out["verification"]["ok"])}
+        if not a.no_judge:
+            j = judge(q["question"], out["answer"], q)
+            row.update({k: j.get(k) for k in ("correctness", "coverage", "clarity", "hallucination", "comment")})
+        print(f"[{q['id']}] {s} done", flush=True)
+        return row, {**row, "question": q["question"], "answer": out["answer"], "trace": out["trace"]}
+
+    tasks = [(q, s) for q in qs for s in a.systems]
+    with ThreadPoolExecutor(a.workers) as ex:
+        done = list(ex.map(lambda t: run(*t), tasks))
+    rows = [r for r, _ in done]
     with open(out_dir / "answers.jsonl", "w", encoding="utf-8") as f:
-        for q in qs:
-            for s in a.systems:
-                print(f"[{q['id']}] {s} ...", flush=True)
-                out = bot.answer(q["question"], s)
-                row = {"id": q["id"], "type": q["type"], "system": s, "latency_s": out["latency_s"],
-                       "tokens": out["tokens"], "numeric_acc": numeric_correct(out["answer"], q),
-                       "format_ok": format_ok(out["answer"]), **readability(out["answer"]),
-                       "unsupported_numbers": len(out["verification"]["unsupported"]),
-                       "num_faithful": float(out["verification"]["ok"])}
-                if not a.no_judge:
-                    j = judge(q["question"], out["answer"], q)
-                    row.update({k: j.get(k) for k in ("correctness", "coverage", "clarity", "hallucination", "comment")})
-                rows.append(row)
-                f.write(json.dumps({**row, "question": q["question"], "answer": out["answer"],
-                                    "trace": out["trace"]}, ensure_ascii=False, default=str) + "\n")
+        for _, rec in done:
+            f.write(json.dumps(rec, ensure_ascii=False, default=str) + "\n")
 
     summarize(rows, qs, a.systems, out_dir)
 

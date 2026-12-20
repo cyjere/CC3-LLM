@@ -22,7 +22,7 @@ EXAMPLES = {
 }
 
 if not config.GRAPH_PATH.exists():
-    st.error(f"Knowledge graph not found ({config.GRAPH_PATH}). Run `python scripts/build_graph.py` first.")
+    st.error(f"Knowledge graph not found ({config.GRAPH_PATH}). Run `python database/build_kb.py` first.")
     st.stop()
 
 
@@ -178,10 +178,10 @@ with tab_kg:
 with tab_eval:
     summ = config.RESULTS_DIR / "summary.csv"
     if not summ.exists():
-        st.info("No results yet. Run `python eval/run_eval.py` (24 questions × 5 systems).")
+        st.info("No results yet. Run `python eval/run_eval.py` (54 questions × 5 systems).")
     else:
         df = pd.read_csv(summ, index_col=0)
-        st.markdown("**24 questions** (8 concepts, 8 multi-hop, 8 numeric) · LLM judge + automatic figure check")
+        st.markdown("**54 questions** (8 concepts, 8 multi-hop, 8 numeric, 30 textbook) · LLM judge + automatic figure check")
         st.dataframe(df, width="stretch")
         imgs = [p for p in ("correctness_by_type.png", "numeric_accuracy.png") if (config.RESULTS_DIR / p).exists()]
         for c, p in zip(st.columns(max(1, len(imgs))), imgs):

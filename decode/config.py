@@ -19,10 +19,10 @@ def _load_dotenv(path: Path) -> None:
 
 
 _load_dotenv(ROOT / ".env")
-CORPUS_DIR = Path(os.getenv("DECODE_CORPUS_DIR", ROOT / "data" / "corpus"))
-STATS_CSV = Path(os.getenv("DECODE_STATS_CSV", ROOT / "data" / "stats" / "france_macro.csv"))
-GRAPH_PATH = Path(os.getenv("DECODE_GRAPH_PATH", ROOT / "data" / "graph.json"))
-RESULTS_DIR = Path(os.getenv("DECODE_RESULTS_DIR", ROOT / "results"))
+CORPUS_DIR = Path(os.getenv("DECODE_CORPUS_DIR", ROOT / "database" / "corpus"))
+STATS_CSV = Path(os.getenv("DECODE_STATS_CSV", ROOT / "database" / "stats" / "macro.csv"))
+GRAPH_PATH = Path(os.getenv("DECODE_GRAPH_PATH", ROOT / "database" / "graph.json"))
+RESULTS_DIR = Path(os.getenv("DECODE_RESULTS_DIR", ROOT / "database" / "results"))
 
 # Models (Anthropic API). Cheap model for extraction/answers, stronger one as judge.
 EXTRACT_MODEL = os.getenv("DECODE_EXTRACT_MODEL", "claude-haiku-5-5")

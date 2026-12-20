@@ -1,0 +1,11 @@
+\begin{tabular}{lcccccc}
+\toprule
+System & Corr.\,(0--2) & Corr.\,multi-hop & Halluc.\,$\downarrow$ & Num.\,acc. & Faithful nums & Latency (s) \\
+\midrule
+LLM only & 1.28 & 1.38 & 0.09 & 0.31 & 0.81 & 5.5 \\
+Chunk RAG & 0.98 & 1.25 & 0.06 & 0.38 & 0.85 & 5.8 \\
+GraphRAG & 0.91 & 0.75 & 0.00 & 0.88 & 0.85 & 6.1 \\
+DECODE $-$ check & 1.52 & 1.50 & 0.04 & 1.00 & 0.87 & 7.7 \\
+\textbf{DECODE} & 1.44 & 1.50 & 0.02 & 1.00 & 1.00 & 8.2 \\
+\bottomrule
+\end{tabular}

@@ -21,7 +21,13 @@ report/*.out
 report/*.synctex.gz
 report/*.tmp
 
-video/*.mp4
-video/tools/
+video/
 overleaf/
 *.zip
+
+# knowledge base: downloaded sources and texts that are not under a free licence stay local
+database/sources/
+database/corpus/*
+!database/corpus/openstax_*
+!database/corpus/decode_*
+database/extractions.jsonl

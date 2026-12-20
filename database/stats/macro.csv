@@ -1,0 +1,1333 @@
+indicator,country,year,value,unit,source
+ecb_deposit_rate,EA20,1999,2.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2000,3.75,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2001,2.25,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2002,1.75,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2003,1.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2004,1.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2005,1.25,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2006,2.5,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2007,3.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2008,2.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2009,0.25,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2010,0.25,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2011,0.25,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2012,0.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2013,0.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2014,-0.2,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2015,-0.3,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2016,-0.4,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2017,-0.4,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2018,-0.4,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2019,-0.5,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2020,-0.5,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2021,-0.5,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2022,2.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2023,4.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2024,3.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2025,2.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate,EA20,2026,2.5,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,1999,1.749,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2000,3.018,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2001,3.288,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2002,2.214,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2003,1.258,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2004,1.0,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2005,1.018,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2006,1.76,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2007,2.839,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2008,3.005,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2009,0.466,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2010,0.25,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2011,0.499,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2012,0.131,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2013,0.0,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2014,-0.087,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2015,-0.206,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2016,-0.38,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2017,-0.4,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2018,-0.4,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2019,-0.429,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2020,-0.5,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2021,-0.5,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2022,0.079,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2023,3.308,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2024,3.732,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2025,2.259,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_deposit_rate_avg,EA20,2026,2.201,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.DFR.LEV
+ecb_mro_rate,EA20,1999,3.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2000,4.75,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2001,3.25,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2002,2.75,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2003,2.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2004,2.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2005,2.25,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2006,3.5,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2007,4.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2008,2.5,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2009,1.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2010,1.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2011,1.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2012,0.75,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2013,0.25,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2014,0.05,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2015,0.05,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2016,0.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2017,0.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2018,0.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2019,0.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2020,0.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2021,0.0,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2022,2.5,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2023,4.5,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2024,3.15,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2025,2.15,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate,EA20,2026,2.65,% per annum (end of year),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,1999,2.712,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2000,4.018,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2001,4.288,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2002,3.214,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2003,2.258,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2004,2.0,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2005,2.018,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2006,2.76,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2007,3.839,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2008,3.9,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2009,1.279,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2010,1.0,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2011,1.249,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2012,0.881,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2013,0.553,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2014,0.163,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2015,0.05,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2016,0.01,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2017,0.0,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2018,0.0,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2019,0.0,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2020,0.0,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2021,0.0,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2022,0.579,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2023,3.808,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2024,4.132,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2025,2.409,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+ecb_mro_rate_avg,EA20,2026,2.351,% per annum (yearly average),ECB Data Portal FM.D.U2.EUR.4F.KR.MRR_RT.LEV
+gdp_growth,AUT,2017,2.272,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,AUT,2018,2.484,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,AUT,2019,1.755,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,AUT,2020,-6.318,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,AUT,2021,4.923,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,AUT,2022,5.453,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,AUT,2023,-0.68,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,AUT,2024,-0.287,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,AUT,2025,0.667,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BEL,2017,1.474,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BEL,2018,1.878,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BEL,2019,2.443,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BEL,2020,-4.793,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BEL,2021,6.254,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BEL,2022,4.029,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BEL,2023,1.579,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BEL,2024,0.898,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BEL,2025,0.938,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BGR,2017,2.746,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BGR,2018,2.601,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BGR,2019,3.252,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BGR,2020,-2.469,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BGR,2021,6.075,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BGR,2022,3.283,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BGR,2023,1.998,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BGR,2024,3.298,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,BGR,2025,3.016,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CHE,2017,1.42,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CHE,2018,3.327,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CHE,2019,1.115,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CHE,2020,-2.255,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CHE,2021,6.176,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CHE,2022,3.534,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CHE,2023,0.997,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CHE,2024,1.515,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CHE,2025,1.608,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CYP,2017,5.751,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CYP,2018,6.272,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CYP,2019,5.876,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CYP,2020,-3.221,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CYP,2021,11.398,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CYP,2022,8.88,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CYP,2023,6.01,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CYP,2024,6.613,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CYP,2025,4.785,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CZE,2017,5.174,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CZE,2018,2.83,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CZE,2019,3.566,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CZE,2020,-5.305,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CZE,2021,4.029,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CZE,2022,2.847,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CZE,2023,0.048,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CZE,2024,1.313,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,CZE,2025,2.628,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DEU,2017,2.9,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DEU,2018,1.237,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DEU,2019,1.087,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DEU,2020,-4.031,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DEU,2021,3.96,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DEU,2022,1.866,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DEU,2023,-1.01,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DEU,2024,0.0,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DEU,2025,0.229,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DNK,2017,3.056,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DNK,2018,1.86,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DNK,2019,1.711,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DNK,2020,-1.78,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DNK,2021,6.5,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DNK,2022,0.444,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DNK,2023,1.127,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DNK,2024,3.861,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,DNK,2025,3.454,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EA20,2017,2.666,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EA20,2018,1.834,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EA20,2019,1.675,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EA20,2020,-5.971,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EA20,2021,6.463,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EA20,2022,3.691,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EA20,2023,0.413,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EA20,2024,1.254,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EA20,2025,1.213,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ESP,2017,2.896,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ESP,2018,2.395,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ESP,2019,1.961,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ESP,2020,-10.94,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ESP,2021,6.683,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ESP,2022,6.37,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ESP,2023,2.36,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ESP,2024,3.672,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ESP,2025,2.592,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EST,2017,5.635,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EST,2018,3.7,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EST,2019,3.726,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EST,2020,-2.884,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EST,2021,8.255,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EST,2022,0.701,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EST,2023,-2.932,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EST,2024,0.105,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EST,2025,1.282,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EU27,2017,2.853,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EU27,2018,2.093,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EU27,2019,1.926,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EU27,2020,-5.511,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EU27,2021,6.397,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EU27,2022,3.598,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EU27,2023,0.429,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EU27,2024,1.423,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,EU27,2025,1.418,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,FIN,2017,3.303,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,FIN,2018,1.193,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,FIN,2019,1.35,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,FIN,2020,-2.491,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,FIN,2021,2.676,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,FIN,2022,0.575,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,FIN,2023,-1.218,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,FIN,2024,1.008,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,FIN,2025,0.74,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,FRA,2015,1.1,% (real GDP growth),INSEE - comptes nationaux base 2014
+gdp_growth,FRA,2016,1.1,% (real GDP growth),INSEE - comptes nationaux base 2014
+gdp_growth,FRA,2017,2.3,% (real GDP growth),INSEE - comptes nationaux base 2014
+gdp_growth,FRA,2018,1.8,% (real GDP growth),INSEE - comptes nationaux base 2014
+gdp_growth,FRA,2019,1.5,% (real GDP growth),INSEE - comptes nationaux base 2014
+gdp_growth,FRA,2020,-7.4,% (real GDP growth),INSEE - comptes nationaux base 2020
+gdp_growth,FRA,2021,6.9,% (real GDP growth),INSEE - comptes nationaux base 2020
+gdp_growth,FRA,2022,2.7,% (real GDP growth),INSEE - comptes nationaux base 2020
+gdp_growth,FRA,2023,1.6,% (real GDP growth),INSEE - comptes nationaux base 2020
+gdp_growth,FRA,2024,1.5,% (real GDP growth; semi-definitive),INSEE - comptes nationaux base 2020
+gdp_growth,FRA,2025,0.8,% (real GDP growth; provisional),INSEE - comptes nationaux base 2020
+gdp_growth,GRC,2017,1.473,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,GRC,2018,2.065,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,GRC,2019,2.277,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,GRC,2020,-9.196,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,GRC,2021,8.655,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,GRC,2022,5.546,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,GRC,2023,2.045,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,GRC,2024,2.139,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,GRC,2025,2.056,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HRV,2017,3.293,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HRV,2018,3.301,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HRV,2019,3.24,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HRV,2020,-8.631,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HRV,2021,13.343,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HRV,2022,7.364,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HRV,2023,3.844,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HRV,2024,3.899,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HRV,2025,3.538,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HUN,2017,4.126,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HUN,2018,5.608,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HUN,2019,5.068,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HUN,2020,-4.335,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HUN,2021,7.222,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HUN,2022,4.118,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HUN,2023,-0.664,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HUN,2024,0.67,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,HUN,2025,0.681,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,IRL,2017,10.107,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,IRL,2018,7.684,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,IRL,2019,4.978,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,IRL,2020,6.983,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,IRL,2021,16.556,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,IRL,2022,8.158,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,IRL,2023,-3.306,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,IRL,2024,3.622,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,IRL,2025,7.97,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ISL,2017,3.485,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ISL,2018,4.661,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ISL,2019,1.138,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ISL,2020,-6.645,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ISL,2021,5.18,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ISL,2022,8.857,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ISL,2023,4.865,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ISL,2024,-0.634,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ISL,2025,1.679,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ITA,2017,1.701,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ITA,2018,0.997,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ITA,2019,0.568,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ITA,2020,-8.721,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ITA,2021,9.215,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ITA,2022,4.905,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ITA,2023,1.001,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ITA,2024,1.065,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ITA,2025,0.618,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LTU,2017,4.612,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LTU,2018,4.918,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LTU,2019,4.829,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LTU,2020,0.489,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LTU,2021,5.399,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LTU,2022,1.227,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LTU,2023,2.943,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LTU,2024,2.983,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LTU,2025,3.003,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LUX,2017,1.317,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LUX,2018,1.611,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LUX,2019,2.749,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LUX,2020,-0.51,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LUX,2021,6.93,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LUX,2022,-1.097,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LUX,2023,0.099,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LUX,2024,2.064,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LUX,2025,1.385,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LVA,2017,3.399,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LVA,2018,4.264,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LVA,2019,0.694,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LVA,2020,-3.479,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LVA,2021,6.943,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LVA,2022,1.728,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LVA,2023,-0.978,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LVA,2024,0.469,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,LVA,2025,2.231,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,MLT,2017,12.971,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,MLT,2018,7.189,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,MLT,2019,4.085,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,MLT,2020,-3.457,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,MLT,2021,13.308,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,MLT,2022,4.06,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,MLT,2023,7.147,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,MLT,2024,5.287,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,MLT,2025,4.723,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NLD,2017,2.782,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NLD,2018,2.259,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NLD,2019,2.3,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NLD,2020,-3.868,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NLD,2021,6.277,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NLD,2022,5.007,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NLD,2023,-0.598,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NLD,2024,1.069,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NLD,2025,1.565,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NOR,2017,2.67,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NOR,2018,1.11,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NOR,2019,1.47,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NOR,2020,-1.361,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NOR,2021,4.143,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NOR,2022,4.08,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NOR,2023,0.353,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NOR,2024,1.413,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,NOR,2025,1.915,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,POL,2017,5.152,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,POL,2018,6.246,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,POL,2019,4.58,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,POL,2020,-2.036,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,POL,2021,6.927,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,POL,2022,5.255,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,POL,2023,0.25,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,POL,2024,3.249,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,POL,2025,3.828,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,PRT,2017,3.315,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,PRT,2018,2.946,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,PRT,2019,2.746,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,PRT,2020,-8.205,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,PRT,2021,5.559,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,PRT,2022,6.986,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,PRT,2023,3.1,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,PRT,2024,2.697,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,PRT,2025,1.884,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ROU,2017,8.195,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ROU,2018,5.299,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ROU,2019,4.415,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ROU,2020,-3.441,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ROU,2021,5.94,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ROU,2022,4.928,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ROU,2023,2.481,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ROU,2024,1.104,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,ROU,2025,0.757,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVK,2017,2.875,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVK,2018,3.864,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVK,2019,2.318,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVK,2020,-2.239,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVK,2021,5.522,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVK,2022,0.579,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVK,2023,2.489,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVK,2024,2.601,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVK,2025,0.872,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVN,2017,5.174,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVN,2018,4.379,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVN,2019,3.505,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVN,2020,-4.085,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVN,2021,8.417,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVN,2022,2.626,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVN,2023,2.629,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVN,2024,2.035,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SVN,2025,1.545,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SWE,2017,1.883,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SWE,2018,1.77,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SWE,2019,2.608,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SWE,2020,-1.934,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SWE,2021,5.226,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SWE,2022,1.255,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SWE,2023,-0.204,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SWE,2024,1.99,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+gdp_growth,SWE,2025,1.59,% (real GDP growth),Eurostat nama_10_gdp (chain-linked volumes)
+inflation,FRA,2015,0.0,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2016,0.2,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2017,1.0,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2018,1.9,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2019,1.1,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2020,0.5,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2021,1.6,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2022,5.2,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2023,4.9,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2024,2.0,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation,FRA,2025,0.9,% (annual avg CPI change),INSEE - L'essentiel sur l'inflation
+inflation_hicp,AUT,2016,1.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,AUT,2017,2.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,AUT,2018,2.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,AUT,2019,1.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,AUT,2020,1.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,AUT,2021,2.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,AUT,2022,8.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,AUT,2023,7.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,AUT,2024,2.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,AUT,2025,3.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BEL,2016,1.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BEL,2017,2.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BEL,2018,2.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BEL,2019,1.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BEL,2020,0.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BEL,2021,3.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BEL,2022,10.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BEL,2023,2.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BEL,2024,4.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BEL,2025,3.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BGR,2016,-1.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BGR,2017,1.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BGR,2018,2.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BGR,2019,2.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BGR,2020,1.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BGR,2021,2.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BGR,2022,13.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BGR,2023,8.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BGR,2024,2.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,BGR,2025,3.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CHE,2016,-0.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CHE,2017,0.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CHE,2018,0.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CHE,2019,0.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CHE,2020,-0.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CHE,2021,0.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CHE,2022,2.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CHE,2023,2.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CHE,2024,1.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CHE,2025,0.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CYP,2016,-1.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CYP,2017,0.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CYP,2018,0.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CYP,2019,0.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CYP,2020,-1.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CYP,2021,2.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CYP,2022,8.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CYP,2023,3.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CYP,2024,2.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CYP,2025,0.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CZE,2016,0.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CZE,2017,2.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CZE,2018,2.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CZE,2019,2.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CZE,2020,3.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CZE,2021,3.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CZE,2022,14.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CZE,2023,12.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CZE,2024,2.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,CZE,2025,2.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DEU,2016,0.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DEU,2017,1.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DEU,2018,1.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DEU,2019,1.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DEU,2020,0.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DEU,2021,3.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DEU,2022,8.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DEU,2023,6.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DEU,2024,2.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DEU,2025,2.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DNK,2016,0.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DNK,2017,1.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DNK,2018,0.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DNK,2019,0.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DNK,2020,0.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DNK,2021,1.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DNK,2022,8.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DNK,2023,3.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DNK,2024,1.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,DNK,2025,1.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EA20,2016,0.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EA20,2017,1.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EA20,2018,1.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EA20,2019,1.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EA20,2020,0.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EA20,2021,2.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EA20,2022,8.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EA20,2023,5.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EA20,2024,2.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EA20,2025,2.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ESP,2016,-0.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ESP,2017,2.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ESP,2018,1.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ESP,2019,0.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ESP,2020,-0.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ESP,2021,3.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ESP,2022,8.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ESP,2023,3.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ESP,2024,2.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ESP,2025,2.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EST,2016,0.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EST,2017,3.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EST,2018,3.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EST,2019,2.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EST,2020,-0.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EST,2021,4.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EST,2022,19.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EST,2023,9.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EST,2024,3.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EST,2025,4.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EU27,2016,0.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EU27,2017,1.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EU27,2018,1.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EU27,2019,1.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EU27,2020,0.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EU27,2021,2.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EU27,2022,9.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EU27,2023,6.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EU27,2024,2.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,EU27,2025,2.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FIN,2016,0.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FIN,2017,0.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FIN,2018,1.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FIN,2019,1.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FIN,2020,0.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FIN,2021,2.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FIN,2022,7.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FIN,2023,4.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FIN,2024,1.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FIN,2025,1.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FRA,2016,0.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FRA,2017,1.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FRA,2018,2.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FRA,2019,1.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FRA,2020,0.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FRA,2021,2.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FRA,2022,5.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FRA,2023,5.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FRA,2024,2.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,FRA,2025,0.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,GRC,2016,0.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,GRC,2017,1.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,GRC,2018,0.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,GRC,2019,0.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,GRC,2020,-1.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,GRC,2021,0.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,GRC,2022,9.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,GRC,2023,4.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,GRC,2024,3.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,GRC,2025,2.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HRV,2016,-0.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HRV,2017,1.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HRV,2018,1.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HRV,2019,0.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HRV,2020,0.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HRV,2021,2.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HRV,2022,10.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HRV,2023,8.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HRV,2024,4.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HRV,2025,4.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HUN,2016,0.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HUN,2017,2.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HUN,2018,2.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HUN,2019,3.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HUN,2020,3.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HUN,2021,5.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HUN,2022,15.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HUN,2023,17.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HUN,2024,3.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,HUN,2025,4.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,IRL,2016,-0.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,IRL,2017,0.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,IRL,2018,0.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,IRL,2019,0.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,IRL,2020,-0.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,IRL,2021,2.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,IRL,2022,8.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,IRL,2023,5.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,IRL,2024,1.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,IRL,2025,2.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ISL,2016,0.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ISL,2017,-1.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ISL,2018,0.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ISL,2019,2.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ISL,2020,1.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ISL,2021,3.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ISL,2022,5.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ISL,2023,8.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ISL,2024,4.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ISL,2025,3.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ITA,2016,-0.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ITA,2017,1.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ITA,2018,1.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ITA,2019,0.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ITA,2020,-0.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ITA,2021,1.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ITA,2022,8.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ITA,2023,5.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ITA,2024,1.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ITA,2025,1.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LTU,2016,0.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LTU,2017,3.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LTU,2018,2.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LTU,2019,2.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LTU,2020,1.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LTU,2021,4.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LTU,2022,18.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LTU,2023,8.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LTU,2024,0.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LTU,2025,3.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LUX,2016,0.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LUX,2017,2.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LUX,2018,2.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LUX,2019,1.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LUX,2020,0.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LUX,2021,3.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LUX,2022,8.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LUX,2023,2.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LUX,2024,2.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LUX,2025,2.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LVA,2016,0.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LVA,2017,2.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LVA,2018,2.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LVA,2019,2.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LVA,2020,0.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LVA,2021,3.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LVA,2022,17.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LVA,2023,9.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LVA,2024,1.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,LVA,2025,3.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,MLT,2016,0.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,MLT,2017,1.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,MLT,2018,1.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,MLT,2019,1.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,MLT,2020,0.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,MLT,2021,0.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,MLT,2022,6.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,MLT,2023,5.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,MLT,2024,2.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,MLT,2025,2.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NLD,2016,0.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NLD,2017,1.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NLD,2018,1.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NLD,2019,2.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NLD,2020,1.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NLD,2021,2.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NLD,2022,11.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NLD,2023,4.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NLD,2024,3.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NLD,2025,3.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NOR,2016,3.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NOR,2017,1.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NOR,2018,3.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NOR,2019,2.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NOR,2020,1.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NOR,2021,3.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NOR,2022,6.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NOR,2023,5.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NOR,2024,2.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,NOR,2025,2.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,POL,2016,-0.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,POL,2017,1.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,POL,2018,1.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,POL,2019,2.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,POL,2020,3.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,POL,2021,5.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,POL,2022,13.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,POL,2023,10.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,POL,2024,3.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,POL,2025,3.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,PRT,2016,0.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,PRT,2017,1.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,PRT,2018,1.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,PRT,2019,0.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,PRT,2020,-0.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,PRT,2021,0.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,PRT,2022,8.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,PRT,2023,5.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,PRT,2024,2.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,PRT,2025,2.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ROU,2016,-1.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ROU,2017,1.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ROU,2018,4.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ROU,2019,3.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ROU,2020,2.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ROU,2021,4.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ROU,2022,12.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ROU,2023,9.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ROU,2024,5.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,ROU,2025,6.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVK,2016,-0.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVK,2017,1.4,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVK,2018,2.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVK,2019,2.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVK,2020,2.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVK,2021,2.8,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVK,2022,12.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVK,2023,11.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVK,2024,3.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVK,2025,4.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVN,2016,-0.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVN,2017,1.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVN,2018,1.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVN,2019,1.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVN,2020,-0.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVN,2021,2.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVN,2022,9.3,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVN,2023,7.2,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVN,2024,2.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SVN,2025,2.5,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SWE,2016,1.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SWE,2017,1.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SWE,2018,2.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SWE,2019,1.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SWE,2020,0.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SWE,2021,2.7,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SWE,2022,8.1,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SWE,2023,5.9,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SWE,2024,2.0,% (annual avg HICP change),Eurostat prc_hicp_aind
+inflation_hicp,SWE,2025,2.6,% (annual avg HICP change),Eurostat prc_hicp_aind
+public_balance,AUT,2016,-1.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,AUT,2017,-0.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,AUT,2018,0.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,AUT,2019,0.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,AUT,2020,-8.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,AUT,2021,-5.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,AUT,2022,-3.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,AUT,2023,-2.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,AUT,2024,-4.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,AUT,2025,-4.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BEL,2016,-2.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BEL,2017,-0.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BEL,2018,-1.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BEL,2019,-2.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BEL,2020,-9.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BEL,2021,-5.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BEL,2022,-3.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BEL,2023,-4.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BEL,2024,-4.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BEL,2025,-5.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BGR,2016,0.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BGR,2017,1.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BGR,2018,1.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BGR,2019,2.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BGR,2020,-3.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BGR,2021,-4.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BGR,2022,-2.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BGR,2023,-2.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BGR,2024,-3.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,BGR,2025,-4.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CYP,2016,0.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CYP,2017,2.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CYP,2018,-3.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CYP,2019,1.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CYP,2020,-5.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CYP,2021,-1.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CYP,2022,2.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CYP,2023,1.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CYP,2024,4.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CYP,2025,3.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CZE,2016,0.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CZE,2017,1.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CZE,2018,0.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CZE,2019,0.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CZE,2020,-5.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CZE,2021,-5.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CZE,2022,-3.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CZE,2023,-3.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CZE,2024,-2.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,CZE,2025,-2.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DEU,2016,1.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DEU,2017,1.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DEU,2018,1.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DEU,2019,1.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DEU,2020,-4.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DEU,2021,-3.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DEU,2022,-1.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DEU,2023,-2.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DEU,2024,-2.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DEU,2025,-2.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DNK,2016,0.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DNK,2017,1.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DNK,2018,0.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DNK,2019,4.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DNK,2020,0.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DNK,2021,4.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DNK,2022,3.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DNK,2023,3.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DNK,2024,4.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,DNK,2025,2.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EA20,2016,-1.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EA20,2017,-1.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EA20,2018,-0.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EA20,2019,-0.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EA20,2020,-7.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EA20,2021,-5.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EA20,2022,-3.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EA20,2023,-3.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EA20,2024,-3.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EA20,2025,-3.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ESP,2016,-4.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ESP,2017,-3.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ESP,2018,-2.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ESP,2019,-3.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ESP,2020,-9.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ESP,2021,-6.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ESP,2022,-4.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ESP,2023,-3.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ESP,2024,-3.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ESP,2025,-2.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EST,2016,-0.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EST,2017,-0.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EST,2018,-0.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EST,2019,-0.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EST,2020,-5.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EST,2021,-2.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EST,2022,-1.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EST,2023,-2.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EST,2024,-1.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EST,2025,-2.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EU27,2016,-1.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EU27,2017,-0.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EU27,2018,-0.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EU27,2019,-0.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EU27,2020,-6.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EU27,2021,-4.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EU27,2022,-3.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EU27,2023,-3.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EU27,2024,-3.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,EU27,2025,-3.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FIN,2016,-1.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FIN,2017,-0.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FIN,2018,-0.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FIN,2019,-0.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FIN,2020,-5.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FIN,2021,-2.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FIN,2022,-0.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FIN,2023,-3.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FIN,2024,-4.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FIN,2025,-3.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FRA,2016,-3.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FRA,2017,-3.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FRA,2018,-2.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FRA,2019,-2.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FRA,2020,-8.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FRA,2021,-6.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FRA,2022,-4.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FRA,2023,-5.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FRA,2024,-5.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,FRA,2025,-5.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,GRC,2016,0.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,GRC,2017,0.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,GRC,2018,0.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,GRC,2019,0.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,GRC,2020,-9.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,GRC,2021,-7.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,GRC,2022,-2.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,GRC,2023,-1.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,GRC,2024,1.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,GRC,2025,2.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HRV,2016,-1.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HRV,2017,0.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HRV,2018,-0.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HRV,2019,0.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HRV,2020,-7.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HRV,2021,-2.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HRV,2022,0.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HRV,2023,-1.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HRV,2024,-2.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HRV,2025,-3.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HUN,2016,-1.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HUN,2017,-2.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HUN,2018,-2.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HUN,2019,-2.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HUN,2020,-7.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HUN,2021,-7.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HUN,2022,-6.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HUN,2023,-7.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HUN,2024,-5.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,HUN,2025,-4.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,IRL,2016,-0.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,IRL,2017,-0.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,IRL,2018,0.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,IRL,2019,0.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,IRL,2020,-4.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,IRL,2021,-1.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,IRL,2022,1.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,IRL,2023,1.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,IRL,2024,4.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,IRL,2025,1.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ITA,2016,-2.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ITA,2017,-2.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ITA,2018,-2.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ITA,2019,-1.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ITA,2020,-9.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ITA,2021,-8.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ITA,2022,-8.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ITA,2023,-7.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ITA,2024,-3.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ITA,2025,-3.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LTU,2016,0.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LTU,2017,0.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LTU,2018,0.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LTU,2019,0.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LTU,2020,-6.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LTU,2021,-1.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LTU,2022,-0.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LTU,2023,-0.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LTU,2024,-1.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LTU,2025,-1.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LUX,2016,1.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LUX,2017,1.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LUX,2018,3.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LUX,2019,2.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LUX,2020,-3.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LUX,2021,1.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LUX,2022,0.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LUX,2023,-0.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LUX,2024,0.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LUX,2025,-1.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LVA,2016,0.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LVA,2017,-0.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LVA,2018,-1.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LVA,2019,-0.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LVA,2020,-4.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LVA,2021,-7.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LVA,2022,-4.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LVA,2023,-2.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LVA,2024,-1.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,LVA,2025,-2.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,MLT,2016,1.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,MLT,2017,3.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,MLT,2018,1.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,MLT,2019,0.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,MLT,2020,-8.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,MLT,2021,-6.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,MLT,2022,-5.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,MLT,2023,-4.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,MLT,2024,-3.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,MLT,2025,-2.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,NLD,2016,0.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,NLD,2017,1.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,NLD,2018,1.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,NLD,2019,1.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,NLD,2020,-3.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,NLD,2021,-2.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,NLD,2022,0.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,NLD,2023,-0.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,NLD,2024,-0.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,NLD,2025,-1.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,POL,2016,-2.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,POL,2017,-1.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,POL,2018,-0.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,POL,2019,-0.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,POL,2020,-6.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,POL,2021,-1.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,POL,2022,-3.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,POL,2023,-5.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,POL,2024,-6.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,POL,2025,-7.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,PRT,2016,-1.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,PRT,2017,-3.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,PRT,2018,-0.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,PRT,2019,0.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,PRT,2020,-5.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,PRT,2021,-2.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,PRT,2022,-0.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,PRT,2023,1.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,PRT,2024,0.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,PRT,2025,0.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ROU,2016,-2.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ROU,2017,-2.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ROU,2018,-2.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ROU,2019,-4.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ROU,2020,-9.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ROU,2021,-7.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ROU,2022,-6.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ROU,2023,-6.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ROU,2024,-9.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,ROU,2025,-7.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVK,2016,-2.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVK,2017,-1.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVK,2018,-1.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVK,2019,-1.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVK,2020,-5.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVK,2021,-5.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVK,2022,-1.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVK,2023,-5.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVK,2024,-5.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVK,2025,-4.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVN,2016,-2.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVN,2017,0.1,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVN,2018,0.9,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVN,2019,0.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVN,2020,-7.7,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVN,2021,-4.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVN,2022,-3.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVN,2023,-2.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVN,2024,-0.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SVN,2025,-2.5,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SWE,2016,0.8,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SWE,2017,1.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SWE,2018,0.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SWE,2019,0.4,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SWE,2020,-3.3,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SWE,2021,-0.2,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SWE,2022,1.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SWE,2023,-1.0,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SWE,2024,-1.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+public_balance,SWE,2025,-1.6,"% of GDP (net lending/borrowing, general government)",Eurostat gov_10dd_edpt1
+unemployment,AUT,2016,6.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,AUT,2017,5.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,AUT,2018,5.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,AUT,2019,4.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,AUT,2020,6.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,AUT,2021,6.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,AUT,2022,4.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,AUT,2023,5.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,AUT,2024,5.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,AUT,2025,5.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BEL,2016,7.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BEL,2017,7.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BEL,2018,6.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BEL,2019,5.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BEL,2020,5.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BEL,2021,6.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BEL,2022,5.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BEL,2023,5.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BEL,2024,5.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BEL,2025,6.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BGR,2016,8.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BGR,2017,7.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BGR,2018,6.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BGR,2019,5.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BGR,2020,6.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BGR,2021,5.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BGR,2022,4.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BGR,2023,4.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BGR,2024,4.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,BGR,2025,3.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CHE,2016,5.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CHE,2017,4.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CHE,2018,4.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CHE,2019,4.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CHE,2020,4.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CHE,2021,5.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CHE,2022,4.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CHE,2023,4.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CHE,2024,4.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CHE,2025,4.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CYP,2016,13.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CYP,2017,11.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CYP,2018,8.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CYP,2019,7.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CYP,2020,7.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CYP,2021,7.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CYP,2022,6.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CYP,2023,5.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CYP,2024,4.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CYP,2025,4.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CZE,2016,4.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CZE,2017,2.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CZE,2018,2.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CZE,2019,2.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CZE,2020,2.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CZE,2021,2.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CZE,2022,2.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CZE,2023,2.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CZE,2024,2.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,CZE,2025,2.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DEU,2016,3.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DEU,2017,3.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DEU,2018,3.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DEU,2019,2.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DEU,2020,3.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DEU,2021,3.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DEU,2022,3.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DEU,2023,3.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DEU,2024,3.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DEU,2025,3.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DNK,2016,6.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DNK,2017,5.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DNK,2018,5.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DNK,2019,5.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DNK,2020,5.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DNK,2021,5.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DNK,2022,4.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DNK,2023,5.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DNK,2024,6.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,DNK,2025,6.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ESP,2016,19.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ESP,2017,17.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ESP,2018,15.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ESP,2019,14.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ESP,2020,15.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ESP,2021,14.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ESP,2022,13.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ESP,2023,12.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ESP,2024,11.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ESP,2025,10.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EST,2016,6.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EST,2017,5.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EST,2018,5.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EST,2019,4.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EST,2020,6.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EST,2021,6.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EST,2022,5.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EST,2023,6.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EST,2024,7.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EST,2025,7.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EU27,2016,9.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EU27,2017,8.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EU27,2018,7.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EU27,2019,6.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EU27,2020,7.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EU27,2021,7.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EU27,2022,6.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EU27,2023,6.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EU27,2024,6.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,EU27,2025,6.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,FIN,2016,8.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,FIN,2017,8.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,FIN,2018,7.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,FIN,2019,6.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,FIN,2020,7.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,FIN,2021,7.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,FIN,2022,6.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,FIN,2023,7.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,FIN,2024,8.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,FIN,2025,9.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,FRA,2015,10.3,% of labour force (ILO),INSEE - derived: 2024 rate + 2.9 pts below 2015 peak
+unemployment,FRA,2018,9.1,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2019,8.5,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2020,8.1,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2021,7.9,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2022,7.3,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2023,7.4,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2024,7.4,% of labour force (ILO),INSEE - Evolution du chomage
+unemployment,FRA,2025,7.7,% of labour force (ILO),INSEE Premiere n°2096
+unemployment,GRC,2016,23.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,GRC,2017,21.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,GRC,2018,19.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,GRC,2019,17.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,GRC,2020,17.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,GRC,2021,14.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,GRC,2022,12.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,GRC,2023,11.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,GRC,2024,10.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,GRC,2025,8.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HRV,2016,13.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HRV,2017,11.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HRV,2018,8.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HRV,2019,6.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HRV,2020,7.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HRV,2021,7.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HRV,2022,6.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HRV,2023,6.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HRV,2024,5.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HRV,2025,4.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HUN,2016,5.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HUN,2017,4.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HUN,2018,3.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HUN,2019,3.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HUN,2020,4.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HUN,2021,4.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HUN,2022,3.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HUN,2023,4.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HUN,2024,4.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,HUN,2025,4.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,IRL,2016,8.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,IRL,2017,6.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,IRL,2018,5.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,IRL,2019,5.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,IRL,2020,5.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,IRL,2021,6.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,IRL,2022,4.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,IRL,2023,4.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,IRL,2024,4.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,IRL,2025,4.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ISL,2016,3.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ISL,2017,2.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ISL,2018,2.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ISL,2019,3.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ISL,2020,5.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ISL,2021,6.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ISL,2022,3.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ISL,2023,3.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ISL,2024,3.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ISL,2025,4.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ITA,2016,11.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ITA,2017,11.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ITA,2018,10.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ITA,2019,9.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ITA,2020,9.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ITA,2021,9.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ITA,2022,8.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ITA,2023,7.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ITA,2024,6.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ITA,2025,6.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LTU,2016,7.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LTU,2017,7.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LTU,2018,6.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LTU,2019,6.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LTU,2020,8.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LTU,2021,7.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LTU,2022,6.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LTU,2023,6.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LTU,2024,7.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LTU,2025,6.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LUX,2016,6.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LUX,2017,5.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LUX,2018,5.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LUX,2019,5.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LUX,2020,6.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LUX,2021,5.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LUX,2022,4.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LUX,2023,5.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LUX,2024,6.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LUX,2025,6.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LVA,2016,9.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LVA,2017,8.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LVA,2018,7.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LVA,2019,6.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LVA,2020,8.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LVA,2021,7.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LVA,2022,6.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LVA,2023,6.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LVA,2024,6.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,LVA,2025,6.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,MLT,2016,4.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,MLT,2017,4.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,MLT,2018,4.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,MLT,2019,4.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,MLT,2020,4.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,MLT,2021,4.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,MLT,2022,3.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,MLT,2023,3.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,MLT,2024,3.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,MLT,2025,2.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NLD,2016,7.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NLD,2017,5.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NLD,2018,4.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NLD,2019,4.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NLD,2020,4.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NLD,2021,4.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NLD,2022,3.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NLD,2023,3.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NLD,2024,3.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NLD,2025,3.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NOR,2016,4.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NOR,2017,4.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NOR,2018,4.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NOR,2019,3.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NOR,2020,4.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NOR,2021,4.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NOR,2022,3.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NOR,2023,3.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NOR,2024,4.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,NOR,2025,4.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,POL,2016,6.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,POL,2017,5.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,POL,2018,3.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,POL,2019,3.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,POL,2020,3.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,POL,2021,3.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,POL,2022,2.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,POL,2023,2.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,POL,2024,2.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,POL,2025,3.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,PRT,2016,11.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,PRT,2017,9.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,PRT,2018,7.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,PRT,2019,6.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,PRT,2020,7.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,PRT,2021,6.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,PRT,2022,6.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,PRT,2023,6.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,PRT,2024,6.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,PRT,2025,6.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ROU,2016,7.2,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ROU,2017,6.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ROU,2018,5.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ROU,2019,4.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ROU,2020,6.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ROU,2021,5.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ROU,2022,5.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ROU,2023,5.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ROU,2024,5.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,ROU,2025,6.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVK,2016,9.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVK,2017,8.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVK,2018,6.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVK,2019,5.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVK,2020,6.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVK,2021,6.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVK,2022,6.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVK,2023,5.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVK,2024,5.3,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVK,2025,5.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVN,2016,8.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVN,2017,6.6,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVN,2018,5.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVN,2019,4.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVN,2020,5.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVN,2021,4.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVN,2022,4.0,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVN,2023,3.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVN,2024,3.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SVN,2025,3.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SWE,2016,7.1,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SWE,2017,6.8,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SWE,2018,6.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SWE,2019,6.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SWE,2020,8.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SWE,2021,8.9,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SWE,2022,7.5,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SWE,2023,7.7,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SWE,2024,8.4,% of labour force (15-74),Eurostat une_rt_a
+unemployment,SWE,2025,8.8,% of labour force (15-74),Eurostat une_rt_a

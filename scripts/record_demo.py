@@ -1,14 +1,14 @@
-"""Record the demo-video questions with the real model (results/demo_runs.jsonl).
+"""Record the demo-video questions with the real model (database/results/demo_runs.jsonl).
 
     python scripts/record_demo.py
-    DECODE_REPLAY=results/demo_runs.jsonl streamlit run app.py
+    DECODE_REPLAY=database/results/demo_runs.jsonl streamlit run app.py
 """
 import os
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-os.environ.setdefault("DECODE_RECORD", str(ROOT / "results" / "demo_runs.jsonl"))
+os.environ.setdefault("DECODE_RECORD", str(ROOT / "database" / "results" / "demo_runs.jsonl"))
 sys.path.insert(0, str(ROOT))
 from decode.agent import Decode  # noqa: E402
 

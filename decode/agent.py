@@ -119,7 +119,8 @@ class Decode:
             g = self.graph.retrieve(question)
             ctx = KnowledgeGraph.format_context(g)
             # stats as text: the LLM has to compute itself
-            ctx += "\n\n## Statistics\n" + "\n".join(f"[stats] {c.text}" for c in stats_as_text_chunks())
+            ctx += "\n\n## Statistics\n" + "\n".join(f"[stats] {c.text}" for c in stats_as_text_chunks()
+                                                       if c.id.endswith(":FRA"))
             trace.append({"tool": "kg", "query": question, "seeds": g["seeds"], "relations": g["relations"][:10],
                           "subgraph": g["subgraph"]})
             r = self.llm.chat(history + [{"role": "user", "content": f"CONTEXT:\n{ctx}\n\nQUESTION: {question}"}],
