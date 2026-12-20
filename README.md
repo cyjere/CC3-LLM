@@ -75,14 +75,12 @@ Toutes les connaissances sont dans `database/` :
 
 ```
 database/
-  sources/     fichiers téléchargés tels quels (PDF, pages HTML, CSV et Excel Eurostat/BCE)
   corpus/      textes du graphe, un fichier par document, préfixé par sa source
   stats/       macro.csv (table utilisée par l'agent) et france_macro_insee.csv (relevés INSEE)
   questions/   1 251 questions de fin de section d'OpenStax (325 avec corrigé)
   licenses/    licence d'OpenStax
   graph.json   graphe de connaissances
-  build_corpus.py   sources/ (PDF, HTML) -> corpus/
-  build_stats.py    sources/ (Eurostat, BCE) + relevés INSEE -> stats/macro.csv
+  results/     résultats de l'évaluation (eval/run_eval.py)
   build_kb.py       corpus/ -> graph.json (appels au LLM en parallèle, reprend là où il s'est arrêté)
 ```
 
@@ -111,11 +109,9 @@ Les textes de la Banque de France, de la BCE, de l'INSEE et de vie-publique appa
 
 Pour la France, le PIB INSEE mélange la base 2014 et la base 2020, et il manque le chômage de 2016-2017. L'outil `query_statistics` lit la liste des indicateurs directement dans `macro.csv`.
 
-Pour ajouter des documents ou mettre à jour les séries :
+Pour reconstruire le graphe (par exemple après avoir ajouté des documents dans `database/corpus/`) :
 
 ```bash
-python database/build_corpus.py          # après avoir déposé des PDF ou des pages dans database/sources/
-python database/build_stats.py           # après avoir retéléchargé des séries Eurostat ou BCE
 python database/build_kb.py --limit 20   # test rapide du graphe
 python database/build_kb.py --workers 8  # graphe complet (environ 1 400 chunks)
 ```
