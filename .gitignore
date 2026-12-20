@@ -24,9 +24,3 @@ report/*.tmp
 video/
 overleaf/
 *.zip
-
-# knowledge base: raw downloads stay local
-database/sources/
-database/build_corpus.py
-database/build_stats.py
-database/extractions.jsonl
