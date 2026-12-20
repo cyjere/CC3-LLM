@@ -1,6 +1,6 @@
 # DECODE
 
-Projet de CC3 du cours de LLMs (UCL1). DECODE est un agent qui explique des notions d'économie simplement, en essayant de ne pas inventer de chiffres.
+Projet de CC3 du cours de LLMs. DECODE est un agent qui explique des notions d'économie simplement, en essayant de ne pas inventer de chiffres.
 
 L'idée de départ : un LLM seul explique plutôt bien les concepts, mais il se trompe souvent dès qu'il faut citer une statistique ou faire un calcul. On a donc séparé les deux :
 
