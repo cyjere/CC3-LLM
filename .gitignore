@@ -1,20 +1,16 @@
-# --- secrets: never commit your API key -------------------------------
 .env
 .env.*
 
-# --- Python ------------------------------------------------------------
 .venv/
 venv/
 __pycache__/
 *.pyc
 .pytest_cache/
 
-# --- OS / editors ------------------------------------------------------
 .DS_Store
 .vscode/
 .idea/
 
-# --- LaTeX build files (keep paper.tex, paper.pdf, ecai.cls/.bst) ------
 report/*.aux
 report/*.log
 report/*.fls
@@ -25,9 +21,7 @@ report/*.out
 report/*.synctex.gz
 report/*.tmp
 
-# --- generated deliverables (uploaded elsewhere, not versioned) ---------
 video/*.mp4
 video/tools/
 overleaf/
 *.zip
-Claude outputs/

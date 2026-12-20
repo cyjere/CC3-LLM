@@ -1,4 +1,4 @@
-"""Offline tests (no API key): `pytest -q`. They run the whole pipeline with the mock LLM."""
+"""Tests with the mock LLM: pytest -q"""
 import os
 import sys
 import tempfile
@@ -24,7 +24,6 @@ def graph():
     return KnowledgeGraph().build(verbose=False)
 
 
-# ------------------------------------------------------------------ deterministic tools
 def test_cumulative_inflation_2021_2023():
     r = StatsDB().query("inflation", "cumulative_growth", start_year=2021, end_year=2023)
     assert r["result"] == pytest.approx(12.12, abs=0.01)
@@ -40,7 +39,6 @@ def test_calculator_is_sandboxed():
     assert "error" in calculator("__import__('os').system('ls')")
 
 
-# ------------------------------------------------------------------ figure check
 def test_check_accepts_sourced_and_rounded_figures():
     sup = support_from('{"values": {"2022": 5.2, "2023": 4.9}, "result": 12.121}')
     assert check_numbers("Prices rose by 12.1% (5,2 % in 2022, 4.9% in 2023) [stats: INSEE].", sup)["ok"]
@@ -51,7 +49,6 @@ def test_check_flags_invented_figure():
     assert v["unsupported"] == [6.3]
 
 
-# ------------------------------------------------------------------ graph + agent
 def test_graph_retrieval_returns_subgraph(graph):
     g = graph.retrieve("How does monetary policy affect inflation?")
     assert g["seeds"] and g["subgraph"]["nodes"]
@@ -64,9 +61,8 @@ def test_every_system_answers(graph, system):
 
 
 def test_agent_self_corrects_unsourced_figure(graph, monkeypatch):
-    """Scripted LLM: 1st final answer invents a figure, the check sends it back, 2nd answer is fixed."""
     script = iter([
-        LLMResponse("Inflation was 6.3% in 2022."),             # draft with an invented figure
+        LLMResponse("Inflation was 6.3% in 2022."),
         LLMResponse("", [{"id": "t", "name": "query_statistics",
                           "input": {"indicator": "inflation", "operation": "series",
                                     "start_year": 2022, "end_year": 2022}}],

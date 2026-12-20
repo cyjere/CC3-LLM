@@ -1,11 +1,4 @@
-"""Step 3 - compare the four systems on the evaluation set.
-
-Usage:
-  python eval/run_eval.py                       # all systems, all questions, with LLM judge
-  python eval/run_eval.py --systems decode rag  # subset
-  python eval/run_eval.py --limit 4 --no-judge  # quick smoke test
-Outputs (results/): answers.jsonl, scores.csv, summary.md, summary_by_type.csv, *.png
-"""
+"""Evaluation: python eval/run_eval.py [--systems ...] [--limit N] [--no-judge] [--rejudge]"""
 import argparse
 import json
 import sys
@@ -30,8 +23,7 @@ def main():
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--no-judge", action="store_true")
     ap.add_argument("--rejudge", action="store_true",
-                    help="re-grade only the answers of results/answers.jsonl the judge could not grade, "
-                         "then rebuild the summaries (answers are not regenerated)")
+                    help="only re-grade the answers the judge failed on")
     a = ap.parse_args()
 
     qs = json.loads((Path(__file__).parent / "questions.json").read_text(encoding="utf-8"))[: a.limit]
@@ -79,10 +71,6 @@ def rejudge(qs, out_dir):
 
 
 def summarize(rows, qs, systems, out_dir):
-    class A:  # keeps the original code below unchanged
-        pass
-    a = A()
-    a.systems = systems
     df = pd.DataFrame(rows)
     df.to_csv(out_dir / "scores.csv", index=False)
     metrics = [m for m in ["correctness", "coverage", "hallucination", "numeric_acc", "num_faithful",
@@ -91,7 +79,7 @@ def summarize(rows, qs, systems, out_dir):
     for m in ("hallucination", "correctness", "coverage", "clarity"):
         if m in df:
             df[m] = pd.to_numeric(df[m], errors="coerce")
-    summ = df.groupby("system")[metrics].mean(numeric_only=True).reindex(a.systems).round(3)
+    summ = df.groupby("system")[metrics].mean(numeric_only=True).reindex(systems).round(3)
     by_type = df.groupby(["type", "system"])[[m for m in ("correctness", "coverage", "numeric_acc", "num_faithful")
                                               if m in df]] \
         .mean(numeric_only=True).round(3)
@@ -99,7 +87,7 @@ def summarize(rows, qs, systems, out_dir):
     summ.rename(index=LABELS).to_csv(out_dir / "summary.csv")
 
     md = ["# DECODE - evaluation summary", "",
-          f"{len(qs)} questions x {len(a.systems)} systems. Answer model: `{config.ANSWER_MODEL}`, "
+          f"{len(qs)} questions x {len(systems)} systems. Answer model: `{config.ANSWER_MODEL}`, "
           f"judge: `{config.JUDGE_MODEL}`.", "",
           "correctness: 0-2 (judge) | coverage: share of key points | hallucination: share of answers with a "
           "false fact | numeric_acc: share of expected figures found (numeric questions) | clarity: 1-5 (judge) | "
@@ -110,13 +98,12 @@ def summarize(rows, qs, systems, out_dir):
     (out_dir / "summary.md").write_text("\n".join(md), encoding="utf-8")
     print("\n" + summ.rename(index=LABELS).to_string())
     print("\n" + by_type.to_string())
-    write_latex_table(df, a.systems, out_dir / "table.tex", len(qs))
-    make_charts(df, by_type, a.systems, out_dir)
+    write_latex_table(df, systems, out_dir / "table.tex", len(qs))
+    make_charts(df, by_type, systems, out_dir)
     print(f"\nResults written to {out_dir}")
 
 
 def write_latex_table(df, systems, path, n_questions):
-    """Results table for the demo paper (report/paper.tex does \\input{../results/table.tex})."""
     def cell(sub, m, fmt="{:.2f}"):
         v = sub[m].mean() if m in sub and sub[m].notna().any() else float("nan")
         return "--" if v != v else fmt.format(v)
@@ -137,7 +124,7 @@ def write_latex_table(df, systems, path, n_questions):
 
 def _table(df):
     try:
-        return df.to_markdown()  # needs `tabulate`
+        return df.to_markdown()
     except ImportError:
         return "```\n" + df.to_string() + "\n```"
 

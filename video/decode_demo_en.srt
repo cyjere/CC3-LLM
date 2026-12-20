@@ -1,6 +1,6 @@
 1
 00:00:00,000 --> 00:00:10,000
-DECODE — Democratizing Economic Concepts via Open Dialogue Engines
+DECODE: Democratizing Economic Concepts via Open Dialogue Engines
 December 2026 · Theory and Practical Applications of Large Language Models
 Yennipena Jérémie Coulibaly · Antoine Salazar
 
@@ -10,11 +10,11 @@ Inflation, interest rates, public debt: economic decisions shape our daily lives
 
 3
 00:00:20,000 --> 00:00:30,000
-More and more people ask chatbots to explain them. But LLMs hallucinate facts…
+More and more people ask chatbots to explain them. But LLMs hallucinate facts
 
 4
 00:00:30,000 --> 00:00:40,000
-…and they are unreliable at arithmetic: a wrong inflation figure looks just as convincing as a right one.
+and they are unreliable at arithmetic: a wrong inflation figure looks just as convincing as a right one.
 
 5
 00:00:40,000 --> 00:00:52,000
@@ -26,19 +26,19 @@ Target audience: high-school students, citizens and teachers.
 
 7
 00:01:05,000 --> 00:01:18,000
-Feature 1 — An LLM reads raw course texts and builds a knowledge graph of economic concepts (GraphRAG-style).
+Feature 1: An LLM reads raw course texts and builds a knowledge graph of economic concepts (GraphRAG-style).
 
 8
 00:01:18,000 --> 00:01:31,000
-Feature 2 — Figures come from an independent INSEE database and a calculator, never from the LLM's memory.
+Feature 2: Figures come from an independent INSEE database and a calculator, never from the LLM's memory.
 
 9
 00:01:31,000 --> 00:01:44,000
-Feature 3 — Constraint-based generation: short answer, everyday example, terms defined, sources cited.
+Feature 3: Constraint-based generation: short answer, everyday example, terms defined, sources cited.
 
 10
 00:01:44,000 --> 00:02:00,000
-Feature 4 (new) — An automatic check verifies that every figure in the answer comes from a source. If not, the agent corrects itself.
+Feature 4 (new): An automatic check verifies that every figure in the answer comes from a source. If not, the agent corrects itself.
 
 11
 00:02:00,000 --> 00:02:15,000
@@ -58,7 +58,7 @@ Stack: Python, Anthropic API, NetworkX, pandas, Streamlit. Evaluated against LLM
 
 15
 00:03:00,000 --> 00:03:15,000
-Demo 1 — A multi-step question: why does the ECB raise interest rates, and what happens to unemployment?
+Demo 1: A multi-step question: why does the ECB raise interest rates, and what happens to unemployment?
 
 16
 00:03:15,000 --> 00:03:35,000
@@ -66,15 +66,15 @@ The agent searches the graph. Here is the sub-graph it used: ECB → interest ra
 
 17
 00:03:35,000 --> 00:03:50,000
-Demo 2 — How much did prices rise in France over 2021–2023? The agent queries the INSEE database…
+Demo 2: How much did prices rise in France over 2021–2023? The agent queries the INSEE database
 
 18
 00:03:50,000 --> 00:04:10,000
-…gets the exact compound increase, explains it with a shopping-basket example, and the check confirms every figure is sourced.
+gets the exact compound increase, explains it with a shopping-basket example, and the check confirms every figure is sourced.
 
 19
 00:04:10,000 --> 00:04:35,000
-Demo 3 — Same question, same model, same prompt: LLM only vs DECODE. Only the grounding changes.
+Demo 3: Same question, same model, same prompt: LLM only vs DECODE. Only the grounding changes.
 
 20
 00:04:35,000 --> 00:04:50,000

@@ -1,8 +1,4 @@
-"""Independent statistics database + deterministic computation tools.
-
-LLMs are unreliable at exact arithmetic and aggregation (Dziri et al., 2023), so every
-number and every calculation is delegated to this module, which the agent calls as a tool.
-"""
+"""INSEE statistics and calculator, used as tools by the agent."""
 from __future__ import annotations
 
 import ast
@@ -61,10 +57,10 @@ class StatsDB:
             res["result"] = max(s, key=s.get)
         elif operation == "argmin":
             res["result"] = min(s, key=s.get)
-        elif operation == "change":  # difference in points between last and first year
+        elif operation == "change":  # in points
             res["result"] = round(v[-1] - v[0], 3)
             res["explanation"] = f"{v[-1]} ({years[-1]}) - {v[0]} ({years[0]}) in percentage points"
-        elif operation == "cumulative_growth":  # compound growth of annual % rates
+        elif operation == "cumulative_growth":
             acc = 1.0
             for x in v:
                 acc *= 1 + x / 100
@@ -80,7 +76,7 @@ _OPS = {ast.Add: op.add, ast.Sub: op.sub, ast.Mult: op.mul, ast.Div: op.truediv,
 
 
 def calculator(expression: str) -> dict:
-    """Safe arithmetic evaluation (no names, no function calls)."""
+    """Arithmetic only, no eval()."""
     def ev(n):
         if isinstance(n, ast.Constant) and isinstance(n.value, (int, float)):
             return n.value

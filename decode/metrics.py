@@ -69,8 +69,7 @@ Be strict with numbers: a wrong figure makes correctness at most 1 and hallucina
 
 
 def _salvage(text: str) -> dict:
-    """Recover the numeric fields from a truncated JSON answer of the judge."""
-    import re
+    """Read the scores from a truncated judge answer."""
     d = {}
     for k in ("correctness", "key_points_covered", "clarity"):
         m = re.search(rf'"{k}"\s*:\s*(\d+)', text)
@@ -89,7 +88,7 @@ def judge(question: str, answer: str, q: dict, attempts: int = 2) -> dict:
     kp = "\n".join(f"{i+1}. {k}" for i, k in enumerate(q["key_points"]))
     prompt = f"QUESTION: {question}\n\nREFERENCE KEY POINTS:\n{kp}\n\nANSWER:\n{answer}"
     d, text = None, ""
-    for _ in range(attempts):  # an empty or truncated answer is retried once
+    for _ in range(attempts):
         r = get_llm().chat([{"role": "user", "content": prompt}], system=JUDGE_SYSTEM,
                            model=config.JUDGE_MODEL, max_tokens=1024)
         text = r.text

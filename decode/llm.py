@@ -1,8 +1,4 @@
-"""Thin wrapper around the Anthropic Messages API, plus an offline mock.
-
-All components call `get_llm().chat(...)`, so the rest of the code never depends on
-the provider. The mock makes the pipeline testable without an API key.
-"""
+"""LLM client (Anthropic API) and a mock for offline tests."""
 from __future__ import annotations
 
 import json
@@ -17,7 +13,7 @@ from . import config
 class LLMResponse:
     text: str
     tool_calls: list = field(default_factory=list)  # [{"id","name","input"}]
-    raw_content: list = field(default_factory=list)  # assistant content blocks to echo back
+    raw_content: list = field(default_factory=list)
     stop_reason: str = "end_turn"
     input_tokens: int = 0
     output_tokens: int = 0
@@ -27,7 +23,7 @@ class AnthropicLLM:
     def __init__(self):
         try:
             import anthropic
-        except ImportError as e:  # pragma: no cover
+        except ImportError as e:
             raise SystemExit("pip install anthropic  (or set DECODE_MOCK=1)") from e
         self.client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY
 
@@ -42,7 +38,7 @@ class AnthropicLLM:
                 resp = self.client.messages.create(**kwargs)
                 break
             except (anthropic.BadRequestError, TypeError) as e:
-                # some models / SDK versions do not accept `temperature`: drop it once and retry
+                # some models refuse temperature
                 if "temperature" in str(e) and "temperature" in kwargs:
                     kwargs.pop("temperature")
                     continue
@@ -67,7 +63,7 @@ class AnthropicLLM:
 
 
 class MockLLM:
-    """Deterministic fake LLM. Good enough to exercise every code path offline."""
+    """Fake LLM for the tests."""
 
     KEY_TERMS = ["inflation", "monetary policy", "interest rate", "european central bank",
                  "unemployment", "gdp", "fiscal policy", "public debt", "budget deficit",
@@ -93,7 +89,6 @@ class MockLLM:
         if "you are a strict grader" in system.lower():
             return LLMResponse(json.dumps({"correctness": 1, "key_points_covered": 1,
                                            "clarity": 3, "hallucination": False, "comment": "mock"}))
-        # Agent behaviour: first turn -> call a tool if available; then answer.
         if tools and isinstance(last, str):
             names = [t["name"] for t in tools]
             if re.search(r"\b(19|20)\d\d\b", low) and "query_statistics" in names:
@@ -124,7 +119,7 @@ def get_llm():
 
 
 def parse_json(text: str):
-    """Extract the first JSON object from a model answer (tolerates ```json fences)."""
+    """First JSON object in the text."""
     m = re.search(r"\{.*\}", text, re.S)
     if not m:
         raise ValueError(f"No JSON found in: {text[:200]}")

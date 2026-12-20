@@ -46,9 +46,7 @@ def load_chunks() -> list[Chunk]:
 
 
 def stats_as_text_chunks(csv_path: Path = config.STATS_CSV) -> list[Chunk]:
-    """Render the statistics table as plain text, so text-only baselines can 'see' the
-    same numbers as the stats tool. This makes the comparison fair: the only difference
-    is WHO does the arithmetic (the LLM itself vs. a deterministic tool)."""
+    """Stats table as text, for the baselines without tools."""
     df = pd.read_csv(csv_path)
     out = []
     for (ind, ctry), g in df.groupby(["indicator", "country"]):

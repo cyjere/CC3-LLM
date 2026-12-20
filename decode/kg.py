@@ -1,14 +1,4 @@
-"""Knowledge-graph construction and graph-based retrieval (GraphRAG-style).
-
-Pipeline (inspired by Edge et al., 2024, "From Local to Global: A Graph RAG Approach"):
-  1. split the corpus into chunks;
-  2. ask an LLM to extract entities + relations from each chunk (JSON);
-  3. merge duplicates into one graph (nodes = concepts, edges = typed relations,
-     each element keeps the ids of the chunks it comes from -> traceability);
-  4. detect communities of densely linked concepts and summarise each with the LLM;
-  5. at query time: link the question to entities, expand the k-hop neighbourhood,
-     and return relations + community summaries + source chunks as grounded context.
-"""
+"""Knowledge graph: LLM extraction, communities and retrieval (based on GraphRAG, Edge et al. 2024)."""
 from __future__ import annotations
 
 import json
@@ -54,7 +44,6 @@ class KnowledgeGraph:
         self.communities: dict[int, dict] = {}    # cid -> {members[], summary}
         self.node_comm: dict[str, int] = {}
 
-    # ------------------------------------------------------------------ build
     def add_extraction(self, data: dict, chunk_id: str):
         for e in data.get("entities", []):
             if not e.get("name"):
@@ -91,13 +80,12 @@ class KnowledgeGraph:
                             model=config.EXTRACT_MODEL, max_tokens=3000)
             try:
                 self.add_extraction(parse_json(resp.text), ch.id)
-            except Exception as e:  # keep going if one chunk fails
+            except Exception as e:
                 print(f"  ! could not parse extraction for {ch.id}: {e}")
         self.detect_communities()
         self.summarise_communities(verbose)
         return self
 
-    # ------------------------------------------------------------ communities
     def adjacency(self):
         adj = defaultdict(lambda: defaultdict(float))
         for (s, t, _), ed in self.edges.items():
@@ -114,7 +102,7 @@ class KnowledgeGraph:
                 for t, w in nbrs.items():
                     g.add_edge(s, t, weight=w)
             parts = nx.community.louvain_communities(g, weight="weight", seed=seed)
-        except ImportError:  # pure-Python label propagation fallback
+        except ImportError:  # label propagation if networkx is missing
             adj = self.adjacency()
             label = {n: n for n in self.nodes}
             for _ in range(20):
@@ -161,7 +149,6 @@ class KnowledgeGraph:
             lines.append(f"- {self.nodes[s]['name']} --{r}--> {self.nodes[t]['name']}")
         return "\n".join(lines)
 
-    # -------------------------------------------------------------- retrieval
     def _ensure_index(self):
         if getattr(self, "_bm25", None) is None:
             self._keys = list(self.nodes)
@@ -169,7 +156,7 @@ class KnowledgeGraph:
             self._bm25 = BM25(texts)
 
     def link_entities(self, question: str, k=6) -> list[str]:
-        """Exact (normalised) name mentions first, then BM25 over entity descriptions."""
+        """Exact name matches first, then BM25 on descriptions."""
         self._ensure_index()
         q = " " + " ".join(tokenize(question)) + " "
         seeds = []
@@ -215,7 +202,7 @@ class KnowledgeGraph:
             if cid is not None and self.communities[cid]["summary"]:
                 comms.append(f"[community {cid}] {self.communities[cid]['summary']}")
         chunk_ids = list(dict.fromkeys(c for k in seeds[:3] for c in self.nodes[k]["chunks"][:1]))
-        # structured sub-graph actually given to the LLM (for the demo UI / traceability)
+        # sub-graph shown in the app
         sub_edges = [{"from": s, "to": t, "label": r} for _, s, t, r, _ in scored[:max_edges]]
         sub_keys = list(dict.fromkeys(list(seeds) + [e[k] for e in sub_edges for k in ("from", "to")]))
         sub_nodes = [{"id": k, "label": self.nodes[k]["name"], "seed": k in seeds, "hop": dist.get(k, 0),
@@ -235,7 +222,6 @@ class KnowledgeGraph:
             parts += ["", "## Source passages"] + [f"[{cid}] {txt}" for cid, txt in ctx["chunks"]]
         return "\n".join(parts)
 
-    # ------------------------------------------------------------- persistence
     def save(self, path=config.GRAPH_PATH):
         data = {"nodes": self.nodes, "chunks": self.chunks,
                 "edges": [{"source": s, "target": t, "relation": r, **ed} for (s, t, r), ed in self.edges.items()],
@@ -262,7 +248,6 @@ class KnowledgeGraph:
                 f"{len(self.communities)} communities, {len(self.chunks)} chunks")
 
     def export_html(self, path, max_nodes=150):
-        """Interactive visualisation of the whole graph (vis-network from CDN)."""
         path.write_text(self.to_html(max_nodes), encoding="utf-8")
 
     def to_html(self, max_nodes=150, height="100vh") -> str:
@@ -278,12 +263,11 @@ class KnowledgeGraph:
 
 
 def _js(x) -> str:
-    """JSON safe to inline in a <script> block (labels come from LLM output)."""
+    """Escape JSON for a <script> tag."""
     return json.dumps(x).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
 
 
 def graph_html(nodes: list[dict], edges: list[dict], height="100vh", title="DECODE") -> str:
-    """Self-contained vis-network page. Seed nodes (if flagged) are drawn larger with a thick border."""
     nodes = [dict(n) for n in nodes]
     for n in nodes:
         if n.pop("seed", False):
@@ -298,6 +282,5 @@ const net = new vis.Network(document.getElementById('g'),
  {{nodes:new vis.DataSet({_js(nodes)}),edges:new vis.DataSet({_js(edges)})}},
  {{nodes:{{shape:'dot',size:14,font:{{size:14}}}},edges:{{font:{{size:10,align:'middle'}},color:{{opacity:0.6}},smooth:{{type:'continuous'}}}},
   physics:{{solver:'forceAtlas2Based',stabilization:{{iterations:200}}}}}});
-// freeze the layout once it is stable so the graph stays readable (and fits the frame)
 net.once('stabilizationIterationsDone', () => {{ net.setOptions({{physics: false}}); net.fit(); }});
 </script></body></html>"""

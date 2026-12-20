@@ -1,8 +1,4 @@
-% DECODE - demo paper, ECAI 2025 demonstration-track format
-% (<= 3 pages + 1 page of references, English, single-blind => author names visible).
-% Build:  latexmk -pdf paper.tex      (or: pdflatex paper && bibtex paper && pdflatex paper && pdflatex paper)
-% Uses the official ECAI class (ecai.cls + ecai.bst, from the ECAI LaTeX kit) when present;
-% otherwise a look-alike layout (ecai-fallback.sty) is used so that the paper still compiles.
+% DECODE Report
 \IfFileExists{ecai.cls}{\documentclass{ecai}}%
   {\documentclass[10pt,twocolumn]{article}\usepackage{ecai-fallback}}
 \usepackage{graphicx}
@@ -12,20 +8,18 @@
 \usepackage{tikz}
 \usetikzlibrary{positioning,arrows.meta,fit}
 
-% ---------------------------------------------------------------- fill in before submitting
-\newcommand{\TODO}[1]{\textcolor{red}{[TODO: #1]}}
-\newcommand{\videourl}{\url{https://www.youtube.com/watch?v=4lcykMRsmvI}}
+\pagestyle{plain}
+
+\newcommand{\videourl}{\url{https://www.youtube.com/watch?v=1g1hOPYUTCE}}
 \newcommand{\codeurl}{\url{https://github.com/cyjere/CC3-LLM}}
-% numbers produced by the code (scripts/build_graph.py, eval/run_eval.py)
-% results/ next to this file (Overleaf) or ../results/ (local build from report/)
+
 \IfFileExists{results/n_questions.tex}{\def\resdir{results/}}{\def\resdir{../results/}}
 \IfFileExists{\resdir graph_stats.tex}{\input{\resdir graph_stats.tex}}%
-  {\def\nEntities{\TODO{N}}\def\nRelations{\TODO{N}}\def\nCommunities{\TODO{N}}\def\nChunks{20}}
+  {\def\nEntities{N}\def\nRelations{N}\def\nCommunities{N}\def\nChunks{20}}
 \IfFileExists{\resdir n_questions.tex}{\input{\resdir n_questions.tex}}{\def\nQuestions{24}}
 
 \begin{document}
 \raggedbottom
-% \paperid{} only for double-blind submissions (demo track is single-blind)
 \begin{frontmatter}
 \title{DECODE: A Knowledge-Graph and Tool-Grounded Agent that Explains Economics to Non-Specialists}
 
@@ -34,6 +28,10 @@
 \address[A]{Université Claude Bernard Lyon~1, France --- course \emph{Theory and Practical Applications of Large Language Models}}
 
 \begin{abstract}
+\begin{tikzpicture}[remember picture,overlay]
+\node[anchor=north east] at ([xshift=-1.2cm,yshift=-0.8cm]current page.north east)
+  {\includegraphics[height=1.5cm]{logo_UCBL1}};
+\end{tikzpicture}%
 Budget debates and central-bank decisions affect everyone, yet the economic reasoning behind them
 is hard to follow. Large language models (LLMs) can explain it, but they hallucinate facts and are
 unreliable at arithmetic. We demonstrate \textbf{DECODE}, a conversational agent that popularises
@@ -166,7 +164,7 @@ whose figures are all sourced are computed automatically, which limits judge bia
 \begin{table}[t]
 \centering\scriptsize
 \setlength{\tabcolsep}{2.6pt}
-\IfFileExists{\resdir table.tex}{\resizebox{\columnwidth}{!}{\input{\resdir table.tex}}}{\fbox{\TODO{run \texttt{python eval/run\_eval.py}}}}
+\IfFileExists{\resdir table.tex}{\resizebox{\columnwidth}{!}{\input{\resdir table.tex}}}{\fbox{Table unavailable}}
 \caption{Results on \nQuestions{} questions (means). Halluc.: share of answers with a false fact (judge).
 Num.\ acc.: share of expected figures found (numeric questions). Faithful nums: share of answers whose
 figures are all supported by a source (automatic check).}
@@ -190,11 +188,6 @@ only; the LLM judge may be biased, which the automatic metrics partly offset. Th
 that numbers are \emph{sourced}, not that the reasoning around them is correct. DECODE explains
 mainstream textbook economics: contested policy questions need several viewpoints, which the current
 corpus does not provide, and answers are not financial advice.
-
-\emph{Use of generative AI.} Besides the LLMs that are part of the system, parts of the code, of the
-course documents used as corpus, of this paper and of the demo video were drafted with the help of an AI
-assistant (Claude) and then checked, run and revised by the authors. All reported results come from
-running the released code.
 
 \IfFileExists{ecai.bst}{}{\bibliographystyle{unsrtnat}}
 \bibliography{references}

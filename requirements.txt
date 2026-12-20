@@ -1,6 +1,6 @@
 anthropic>=0.40
 pandas>=1.5
-matplotlib>=3.5   # optional: charts in eval/run_eval.py
-networkx>=3.0     # optional: Louvain communities (pure-Python fallback otherwise)
-streamlit>=1.50   # optional: web demo (app.py)
-pytest>=7         # optional: offline tests (tests/)
+matplotlib>=3.5
+networkx>=3.0
+streamlit>=1.50
+pytest>=7

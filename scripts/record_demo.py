@@ -1,7 +1,7 @@
 """Record the demo-video questions with the real model (results/demo_runs.jsonl).
 
     python scripts/record_demo.py
-    DECODE_REPLAY=results/demo_runs.jsonl streamlit run app.py   # replays these genuine runs offline
+    DECODE_REPLAY=results/demo_runs.jsonl streamlit run app.py
 """
 import os
 import sys

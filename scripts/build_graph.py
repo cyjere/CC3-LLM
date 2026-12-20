@@ -16,7 +16,7 @@ if __name__ == "__main__":
     html = config.RESULTS_DIR / "knowledge_graph.html"
     html.parent.mkdir(exist_ok=True)
     g.export_html(html)
-    # numbers used by the demo paper (report/paper.tex)
+    # for paper.tex
     (config.RESULTS_DIR / "graph_stats.tex").write_text(
         f"\\def\\nEntities{{{len(g.nodes)}}}\\def\\nRelations{{{len(g.edges)}}}"
         f"\\def\\nCommunities{{{len(g.communities)}}}\\def\\nChunks{{{len(g.chunks)}}}\n", encoding="utf-8")
